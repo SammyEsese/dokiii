@@ -1,0 +1,1955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ondiek Oginga & Company, Advocates — A virtual law firm delivering accessible, professional legal services in Kenyan law and international practice. Family law, succession, corporate, immigration, human rights, employment, conveyancing, cyber law, criminal defence, defamation.">
+<meta name="keywords" content="Kenyan lawyer, advocate Kenya, virtual law firm, family law Kenya, succession Kenya, immigration Kenya, corporate law Kenya, employment law Kenya, cyber law Kenya, criminal defence Kenya">
+<title>Ondiek Oginga & Company, Advocates | Nairobi, Kenya</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --ink: #1a1612; --ivory: #f7f3ed; --gold: #b8922a; --gold-light: #e8d5a3;
+  --rust: #8b3a2a; --muted: #6b6056; --border: rgba(26,22,18,0.12);
+  --serif: 'Cormorant Garamond', Georgia, serif; --sans: 'DM Sans', sans-serif;
+}
+html { scroll-behavior: smooth; }
+body { font-family: var(--sans); background: var(--ivory); color: var(--ink); font-size: 15px; line-height: 1.6; }
+
+/* ===== NAV ===== */
+nav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.1rem 4rem; border-bottom: 1px solid var(--border);
+  background: var(--ivory); position: sticky; top: 0; z-index: 100;
+}
+.logo-name { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; color: var(--ink); }
+.logo-tag { font-size: 9.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); font-weight: 500; display: block; margin-top: 1px; }
+.nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
+.nav-links a { font-size: 12.5px; letter-spacing: 0.06em; text-decoration: none; color: var(--muted); text-transform: uppercase; font-weight: 500; transition: color 0.2s; cursor: pointer; }
+.nav-links a:hover { color: var(--ink); }
+.nav-cta { background: var(--ink) !important; color: var(--ivory) !important; padding: 0.5rem 1.3rem !important; border-radius: 2px; }
+.nav-cta:hover { background: var(--rust) !important; }
+
+/* ===== PAGE SYSTEM ===== */
+.page { display: none; }
+.page.active { display: block; }
+
+/* ===== SHARED COMPONENTS ===== */
+.section-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.85rem; }
+.section-heading { font-family: var(--serif); font-size: 2.2rem; font-weight: 600; line-height: 1.15; color: var(--ink); margin-bottom: 1.25rem; }
+.section-heading em { font-style: italic; color: var(--rust); }
+.btn-primary { background: var(--gold); color: var(--ink); padding: 0.8rem 1.8rem; font-family: var(--sans); font-size: 12.5px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; border: none; cursor: pointer; border-radius: 2px; transition: background 0.2s, transform 0.15s; }
+.btn-primary:hover { background: #a07820; transform: translateY(-1px); }
+.btn-ghost { font-size: 12.5px; font-weight: 500; color: var(--ink); letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; border: none; background: none; display: inline-flex; align-items: center; gap: 0.4rem; transition: gap 0.2s; }
+.btn-ghost:hover { gap: 0.7rem; }
+.back-btn { font-size: 12px; color: var(--gold); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 500; cursor: pointer; background: none; border: none; display: flex; align-items: center; gap: 0.4rem; margin-bottom: 2.5rem; padding: 0; }
+.back-btn:hover { color: var(--rust); }
+
+/* ===== HERO ===== */
+.hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 86vh; overflow: hidden; }
+.hero-left { padding: 5rem 4rem 4rem; display: flex; flex-direction: column; justify-content: center; position: relative; }
+.hero-left::before { content: ''; position: absolute; top:0;left:0;right:0;bottom:0; background: repeating-linear-gradient(90deg,transparent,transparent 79px,rgba(184,146,42,0.06) 79px,rgba(184,146,42,0.06) 80px); pointer-events: none; }
+.hero-eyebrow { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.4rem; }
+.hero-eyebrow span { font-size: 10.5px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+.hero-eyebrow::before { content: ''; display: block; width: 28px; height: 1px; background: var(--gold); }
+.hero-headline { font-family: var(--serif); font-size: clamp(2.5rem, 4.5vw, 3.8rem); line-height: 1.08; font-weight: 600; color: var(--ink); margin-bottom: 1.5rem; letter-spacing: -0.01em; }
+.hero-headline em { font-style: italic; color: var(--rust); }
+.hero-sub { font-size: 14.5px; color: var(--muted); max-width: 400px; line-height: 1.8; margin-bottom: 2.25rem; }
+.hero-actions { display: flex; gap: 1rem; align-items: center; }
+.hero-right { background: var(--ink); position: relative; display: flex; align-items: flex-end; padding: 2.5rem; overflow: hidden; }
+.hero-right::before { content: '§'; position: absolute; top: -40px; right: -20px; font-family: var(--serif); font-size: 26rem; color: rgba(255,255,255,0.03); line-height: 1; user-select: none; }
+.hero-card { background: rgba(247,243,237,0.06); border: 1px solid rgba(247,243,237,0.12); border-radius: 4px; padding: 1.75rem; width: 100%; position: relative; z-index: 1; }
+.hero-card-title { font-family: var(--serif); font-size: 1.05rem; color: var(--ivory); margin-bottom: 1.1rem; font-weight: 400; }
+.practice-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.4rem; }
+.pill { padding: 0.3rem 0.75rem; border: 1px solid rgba(184,146,42,0.35); border-radius: 100px; font-size: 11px; color: var(--gold-light); letter-spacing: 0.04em; cursor: pointer; transition: background 0.2s; }
+.pill:hover { background: rgba(184,146,42,0.12); }
+.hero-stat-row { display: flex; gap: 2rem; padding-top: 1.25rem; border-top: 1px solid rgba(247,243,237,0.1); }
+.hero-stat { display: flex; flex-direction: column; gap: 2px; }
+.stat-num { font-family: var(--serif); font-size: 1.9rem; font-weight: 600; color: var(--gold); line-height: 1; }
+.stat-label { font-size: 10.5px; color: rgba(247,243,237,0.5); letter-spacing: 0.08em; text-transform: uppercase; }
+
+/* ===== MARQUEE ===== */
+.marquee-bar { background: var(--gold); padding: 0.6rem 0; overflow: hidden; white-space: nowrap; }
+.marquee-inner { display: inline-flex; gap: 3rem; animation: marquee 30s linear infinite; }
+.marquee-inner span { font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink); font-weight: 500; flex-shrink: 0; }
+.marquee-inner span::before { content: '◆'; margin-right: 1rem; font-size: 7px; opacity: 0.6; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ===== ABOUT STRIP ===== */
+.about-strip { display: grid; grid-template-columns: 1fr 1.6fr; border-bottom: 1px solid var(--border); }
+.about-left { padding: 4.5rem 4rem; border-right: 1px solid var(--border); display: flex; flex-direction: column; justify-content: center; }
+.about-body { font-size: 14px; color: var(--muted); line-height: 1.85; max-width: 340px; }
+.about-right { padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); }
+.value-cell { background: var(--ivory); padding: 1.75rem 1.5rem; display: flex; flex-direction: column; gap: 0.6rem; }
+.value-num { font-family: var(--serif); font-size: 2.2rem; font-weight: 600; color: var(--gold); }
+.value-title { font-size: 13px; font-weight: 500; color: var(--ink); }
+.value-desc { font-size: 12px; color: var(--muted); line-height: 1.7; }
+
+/* ===== PRACTICE AREAS ===== */
+.practice-section { padding: 5rem 4rem; }
+.section-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+.practice-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+.practice-card { background: var(--ivory); padding: 2rem 1.75rem; display: flex; flex-direction: column; gap: 0.75rem; transition: background 0.25s; cursor: pointer; position: relative; overflow: hidden; }
+.practice-card::after { content: ''; position: absolute; bottom: 0; left: 0; height: 2px; width: 0; background: var(--gold); transition: width 0.3s ease; }
+.practice-card:hover { background: #f0ebe2; }
+.practice-card:hover::after { width: 100%; }
+.practice-icon { font-size: 1.5rem; line-height: 1; margin-bottom: 0.2rem; }
+.practice-title { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; color: var(--ink); }
+.practice-desc { font-size: 12.5px; color: var(--muted); line-height: 1.75; }
+.practice-link { font-size: 11.5px; color: var(--gold); letter-spacing: 0.06em; text-transform: uppercase; font-weight: 500; margin-top: auto; }
+
+/* ===== PRACTICE DETAIL ===== */
+.practice-detail { padding: 4rem; }
+.detail-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 4rem; }
+.detail-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.75rem; }
+.detail-headline { font-family: var(--serif); font-size: 3rem; font-weight: 600; line-height: 1.1; margin-bottom: 1.5rem; }
+.detail-headline em { font-style: italic; color: var(--rust); }
+.detail-intro { font-size: 15px; color: var(--muted); line-height: 1.85; margin-bottom: 2rem; border-left: 2px solid var(--gold); padding-left: 1.25rem; font-style: italic; font-family: var(--serif); }
+.detail-body { font-size: 14px; color: var(--ink); line-height: 1.9; margin-bottom: 1.5rem; }
+.detail-body p { margin-bottom: 1rem; }
+.detail-services-title { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; margin: 2rem 0 1rem; }
+.service-list { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+.service-list li { font-size: 13.5px; color: var(--ink); padding-left: 1.25rem; position: relative; line-height: 1.6; }
+.service-list li::before { content: '—'; position: absolute; left: 0; color: var(--gold); font-weight: 600; }
+.detail-sidebar { display: flex; flex-direction: column; gap: 1.5rem; }
+.sidebar-card { border: 1px solid var(--border); padding: 1.5rem; border-radius: 4px; }
+.sidebar-card-title { font-family: var(--serif); font-size: 1rem; font-weight: 600; margin-bottom: 0.75rem; }
+.sidebar-card p { font-size: 13px; color: var(--muted); line-height: 1.7; }
+.sidebar-cta { background: var(--ink); color: var(--ivory); padding: 0.9rem 1.5rem; font-size: 12.5px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; border: none; cursor: pointer; border-radius: 2px; width: 100%; margin-top: 0.75rem; transition: background 0.2s; }
+.sidebar-cta:hover { background: var(--rust); }
+.statute-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.statute-list li { font-size: 12.5px; color: var(--muted); padding-left: 1rem; position: relative; }
+.statute-list li::before { content: '§'; position: absolute; left: 0; color: var(--gold); font-size: 11px; }
+
+/* ===== PROCESS ===== */
+.process-section { background: var(--ink); padding: 5rem 4rem; }
+.process-section .section-label { color: var(--gold); }
+.process-section .section-heading { color: var(--ivory); }
+.process-steps { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 3rem; border: 1px solid rgba(255,255,255,0.08); }
+.step { padding: 2.25rem 1.75rem; border-right: 1px solid rgba(255,255,255,0.08); }
+.step:last-child { border-right: none; }
+.step-num { font-family: var(--serif); font-size: 3.2rem; font-weight: 600; color: rgba(184,146,42,0.22); line-height: 1; margin-bottom: 1.25rem; }
+.step-title { font-family: var(--serif); font-size: 1.1rem; color: var(--ivory); margin-bottom: 0.65rem; font-weight: 600; }
+.step-desc { font-size: 12.5px; color: rgba(247,243,237,0.5); line-height: 1.75; }
+
+/* ===== TESTIMONIALS ===== */
+.testimonial-section { padding: 5rem 4rem; border-bottom: 1px solid var(--border); }
+.testimonial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2.5rem; }
+.testimonial-card { border: 1px solid var(--border); padding: 1.75rem; border-radius: 4px; display: flex; flex-direction: column; gap: 0.85rem; }
+.quote-mark { font-family: var(--serif); font-size: 3rem; color: var(--gold-light); line-height: 0.7; font-weight: 600; }
+.quote-text { font-family: var(--serif); font-size: 0.95rem; font-style: italic; color: var(--ink); line-height: 1.75; }
+.quote-author { font-size: 11.5px; font-weight: 500; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: auto; padding-top: 0.85rem; border-top: 1px solid var(--border); }
+
+/* ===== CTA BANNER ===== */
+.cta-banner { background: var(--rust); padding: 4.5rem 4rem; display: flex; justify-content: space-between; align-items: center; gap: 3rem; }
+.cta-heading { font-family: var(--serif); font-size: 2.6rem; font-weight: 600; color: var(--ivory); line-height: 1.1; max-width: 520px; }
+.btn-cta { background: var(--ivory); color: var(--rust); padding: 1rem 2.25rem; font-family: var(--sans); font-size: 12.5px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; border: none; cursor: pointer; border-radius: 2px; white-space: nowrap; transition: background 0.2s, transform 0.15s; }
+.btn-cta:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+/* ===== TEAM PAGE ===== */
+.team-section { padding: 5rem 4rem; }
+.team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 3rem; }
+.team-card { border: 1px solid var(--border); border-radius: 4px; overflow: hidden; transition: transform 0.2s; }
+.team-card:hover { transform: translateY(-3px); }
+.team-avatar { height: 260px; background: var(--ink); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.team-avatar::before { content: attr(data-initials); font-family: var(--serif); font-size: 4.5rem; font-weight: 600; color: rgba(184,146,42,0.35); }
+.team-avatar::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 60%; background: linear-gradient(to top, rgba(26,22,18,0.6), transparent); }
+.team-info { padding: 1.5rem; }
+.team-name { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; color: var(--ink); margin-bottom: 0.25rem; }
+.team-title { font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.85rem; }
+.team-bio { font-size: 13px; color: var(--muted); line-height: 1.75; margin-bottom: 1rem; }
+.team-areas { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.team-pill { padding: 0.2rem 0.65rem; border: 1px solid var(--border); border-radius: 100px; font-size: 11px; color: var(--muted); }
+.values-strip { background: var(--ink); padding: 4rem; margin-top: 5rem; }
+.values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 2.5rem; }
+.value-item { display: flex; flex-direction: column; gap: 0.5rem; }
+.value-item-icon { font-size: 1.6rem; margin-bottom: 0.3rem; }
+.value-item-title { font-family: var(--serif); font-size: 1.1rem; color: var(--ivory); font-weight: 600; }
+.value-item-desc { font-size: 12.5px; color: rgba(247,243,237,0.5); line-height: 1.7; }
+
+/* ===== BLOG PAGE ===== */
+.blog-section { padding: 5rem 4rem; }
+.blog-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 3.5rem; margin-top: 3rem; }
+.blog-main { display: flex; flex-direction: column; gap: 2.5rem; }
+.blog-card { border: 1px solid var(--border); border-radius: 4px; overflow: hidden; cursor: pointer; transition: transform 0.2s; display: grid; grid-template-columns: 2fr 1fr; }
+.blog-card:hover { transform: translateY(-2px); }
+.blog-card.featured { grid-template-columns: 1fr; grid-column: 1 / -1; }
+.blog-card-img { background: var(--ink); min-height: 200px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.blog-card.featured .blog-card-img { min-height: 280px; }
+.blog-card-img-symbol { font-family: var(--serif); font-size: 8rem; color: rgba(184,146,42,0.15); user-select: none; }
+.blog-card-content { padding: 1.75rem; display: flex; flex-direction: column; gap: 0.65rem; }
+.blog-cat { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+.blog-title { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; line-height: 1.25; color: var(--ink); }
+.blog-card.featured .blog-title { font-size: 1.6rem; }
+.blog-excerpt { font-size: 13px; color: var(--muted); line-height: 1.7; }
+.blog-meta { font-size: 11.5px; color: var(--muted); margin-top: auto; padding-top: 0.75rem; border-top: 1px solid var(--border); }
+.blog-sidebar { display: flex; flex-direction: column; gap: 1.5rem; }
+.sidebar-widget { border: 1px solid var(--border); padding: 1.5rem; border-radius: 4px; }
+.widget-title { font-family: var(--serif); font-size: 1rem; font-weight: 600; color: var(--ink); margin-bottom: 1rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border); }
+.widget-list { list-style: none; display: flex; flex-direction: column; }
+.widget-list li { padding: 0.6rem 0; border-bottom: 1px solid var(--border); font-size: 13px; color: var(--muted); cursor: pointer; transition: color 0.2s; }
+.widget-list li:last-child { border-bottom: none; }
+.widget-list li:hover { color: var(--ink); }
+.widget-tag-cloud { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.widget-tag { padding: 0.25rem 0.65rem; border: 1px solid var(--border); border-radius: 100px; font-size: 11.5px; color: var(--muted); cursor: pointer; transition: border-color 0.2s, color 0.2s; }
+.widget-tag:hover { border-color: var(--gold); color: var(--gold); }
+
+/* Blog post detail */
+.blog-post-detail { padding: 4rem; max-width: 760px; margin: 0 auto; }
+.post-meta { font-size: 12px; color: var(--muted); margin-bottom: 1rem; letter-spacing: 0.04em; }
+.post-headline { font-family: var(--serif); font-size: 2.8rem; font-weight: 600; line-height: 1.1; margin-bottom: 1rem; }
+.post-intro { font-family: var(--serif); font-size: 1.1rem; font-style: italic; color: var(--muted); line-height: 1.8; margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+.post-body { font-size: 15px; line-height: 1.9; color: var(--ink); }
+.post-body h3 { font-family: var(--serif); font-size: 1.4rem; font-weight: 600; margin: 2rem 0 0.75rem; }
+.post-body p { margin-bottom: 1.25rem; }
+.post-body ul { margin: 0 0 1.25rem 1.5rem; }
+.post-body li { margin-bottom: 0.4rem; font-size: 14.5px; color: var(--muted); }
+.post-disclaimer { background: rgba(184,146,42,0.08); border-left: 3px solid var(--gold); padding: 1rem 1.25rem; font-size: 13px; color: var(--muted); line-height: 1.7; margin-top: 2.5rem; border-radius: 0 4px 4px 0; }
+
+/* ===== BOOKING PAGE ===== */
+.booking-page { padding: 5rem 4rem; }
+.booking-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 4rem; margin-top: 2.5rem; }
+.booking-form { display: flex; flex-direction: column; gap: 1.25rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+.form-label { font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.form-input { border: 1px solid var(--border); padding: 0.75rem 1rem; font-family: var(--sans); font-size: 14px; color: var(--ink); background: white; border-radius: 2px; transition: border-color 0.2s; outline: none; }
+.form-input:focus { border-color: var(--gold); }
+.form-select { border: 1px solid var(--border); padding: 0.75rem 1rem; font-family: var(--sans); font-size: 14px; color: var(--ink); background: white; border-radius: 2px; appearance: none; outline: none; cursor: pointer; }
+.form-textarea { border: 1px solid var(--border); padding: 0.75rem 1rem; font-family: var(--sans); font-size: 14px; color: var(--ink); background: white; border-radius: 2px; resize: vertical; min-height: 120px; outline: none; transition: border-color 0.2s; }
+.form-textarea:focus { border-color: var(--gold); }
+.btn-submit { background: var(--gold); color: var(--ink); padding: 0.9rem 2rem; font-family: var(--sans); font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; border: none; cursor: pointer; border-radius: 2px; transition: background 0.2s; width: 100%; }
+.btn-submit:hover { background: #a07820; }
+.booking-info { display: flex; flex-direction: column; gap: 1.5rem; }
+.info-card { border: 1px solid var(--border); padding: 1.5rem; border-radius: 4px; }
+.info-card-title { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); margin-bottom: 0.75rem; }
+.info-item { display: flex; gap: 0.75rem; margin-bottom: 0.75rem; font-size: 13px; color: var(--muted); align-items: flex-start; line-height: 1.5; }
+.info-icon { color: var(--gold); font-size: 14px; margin-top: 1px; flex-shrink: 0; }
+.fee-table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 0.5rem; }
+.fee-table td { padding: 0.5rem 0; border-bottom: 1px solid var(--border); color: var(--muted); }
+.fee-table td:last-child { text-align: right; color: var(--ink); font-weight: 500; }
+.success-msg { display: none; background: #f0f7ed; border: 1px solid #c0d9b5; padding: 1.75rem; border-radius: 4px; font-size: 14px; color: #3b6d11; text-align: center; line-height: 1.8; }
+
+/* ===== FOOTER ===== */
+footer { background: #120f0b; padding: 3.5rem 4rem 2rem; color: rgba(247,243,237,0.5); }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2.5rem; margin-bottom: 2.5rem; padding-bottom: 2.5rem; border-bottom: 1px solid rgba(255,255,255,0.07); }
+.footer-about .logo-name { font-size: 1.1rem; color: var(--ivory); }
+.footer-about .logo-tag { color: var(--gold); }
+.footer-about p { margin-top: 0.85rem; font-size: 12.5px; line-height: 1.8; max-width: 260px; }
+.footer-col h4 { font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 1rem; }
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.footer-col ul li a { font-size: 12.5px; color: rgba(247,243,237,0.5); text-decoration: none; cursor: pointer; transition: color 0.2s; }
+.footer-col ul li a:hover { color: var(--ivory); }
+.footer-bottom { display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; }
+.lsk-badge { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 11.5px; color: rgba(247,243,237,0.4); }
+
+/* ===== WA FLOAT ===== */
+.wa-float { position: fixed; bottom: 2rem; right: 2rem; width: 50px; height: 50px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 999; transition: transform 0.2s; box-shadow: 0 4px 14px rgba(37,211,102,0.3); }
+.wa-float:hover { transform: scale(1.08); }
+.wa-float svg { width: 26px; height: 26px; fill: white; }
+
+/* ===== ANIMATIONS ===== */
+.fade-in { opacity: 0; transform: translateY(16px); animation: fadeUp 0.65s ease forwards; }
+.fade-in:nth-child(2) { animation-delay: 0.15s; }
+.fade-in:nth-child(3) { animation-delay: 0.28s; }
+.fade-in:nth-child(4) { animation-delay: 0.38s; }
+@keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+
+/* ===== CHAT WIDGET ===== */
+.chat-bubble { position: fixed; bottom: 2rem; left: 2rem; z-index: 998; }
+.chat-toggle { width: 50px; height: 50px; background: var(--ink); border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 4px 14px rgba(26,22,18,0.25); transition: transform 0.2s; border: none; }
+.chat-toggle:hover { transform: scale(1.08); }
+.chat-toggle svg { width: 24px; height: 24px; fill: var(--ivory); }
+.chat-box { position: absolute; bottom: 62px; left: 0; width: 320px; background: white; border-radius: 8px; box-shadow: 0 8px 32px rgba(26,22,18,0.18); border: 1px solid var(--border); display: none; flex-direction: column; overflow: hidden; }
+.chat-box.open { display: flex; }
+.chat-header { background: var(--ink); padding: 1rem 1.25rem; display: flex; align-items: center; gap: 0.75rem; }
+.chat-header-title { font-family: var(--serif); font-size: 1rem; color: var(--ivory); font-weight: 600; }
+.chat-header-sub { font-size: 11px; color: rgba(247,243,237,0.55); }
+.chat-online { width: 8px; height: 8px; background: #25D366; border-radius: 50%; flex-shrink: 0; }
+.chat-messages { padding: 1rem; display: flex; flex-direction: column; gap: 0.75rem; max-height: 260px; overflow-y: auto; }
+.chat-msg { padding: 0.65rem 0.85rem; border-radius: 6px; font-size: 13px; line-height: 1.55; max-width: 88%; }
+.chat-msg.bot { background: #f0ebe2; color: var(--ink); align-self: flex-start; }
+.chat-msg.user { background: var(--ink); color: var(--ivory); align-self: flex-end; }
+.chat-options { padding: 0 1rem 0.75rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chat-opt { padding: 0.35rem 0.75rem; border: 1px solid var(--border); border-radius: 100px; font-size: 12px; color: var(--ink); cursor: pointer; background: white; transition: background 0.2s; }
+.chat-opt:hover { background: #f0ebe2; border-color: var(--gold); }
+.chat-input-row { display: flex; gap: 0; border-top: 1px solid var(--border); }
+.chat-input { flex: 1; border: none; padding: 0.75rem 1rem; font-family: var(--sans); font-size: 13px; outline: none; }
+.chat-send { background: var(--gold); border: none; padding: 0.75rem 1rem; cursor: pointer; font-size: 14px; transition: background 0.2s; }
+.chat-send:hover { background: #a07820; }
+
+/* ===== LEGAL SITUATION CHECKER ===== */
+.checker-page { padding: 5rem 4rem; }
+.checker-hero { background: var(--ink); padding: 3.5rem 4rem; border-radius: 8px; margin-bottom: 3rem; position: relative; overflow: hidden; }
+.checker-hero::before { content: '§'; font-family: var(--serif); font-size: 20rem; color: rgba(255,255,255,0.03); position: absolute; right: -2rem; top: -3rem; line-height: 1; pointer-events: none; }
+.checker-hero .section-label { color: var(--gold); }
+.checker-hero h2 { font-family: var(--serif); font-size: 2.4rem; font-weight: 600; color: var(--ivory); line-height: 1.15; margin-bottom: 1rem; }
+.checker-hero p { font-size: 14px; color: rgba(247,243,237,0.55); max-width: 560px; line-height: 1.8; }
+.checker-input-area { background: white; border-radius: 8px; padding: 2rem; margin-bottom: 2.5rem; border: 1px solid var(--border); }
+.checker-input-area h3 { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; margin-bottom: 0.5rem; }
+.checker-input-area p { font-size: 13px; color: var(--muted); margin-bottom: 1.25rem; }
+.checker-textarea { width: 100%; border: 1px solid var(--border); padding: 1rem; font-family: var(--sans); font-size: 14px; color: var(--ink); border-radius: 4px; resize: vertical; min-height: 90px; outline: none; transition: border-color 0.2s; }
+.checker-textarea:focus { border-color: var(--gold); }
+.checker-examples { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; margin-bottom: 1.25rem; }
+.checker-example { padding: 0.35rem 0.85rem; border: 1px dashed rgba(184,146,42,0.4); border-radius: 100px; font-size: 12px; color: var(--muted); cursor: pointer; transition: all 0.2s; }
+.checker-example:hover { border-color: var(--gold); color: var(--gold); background: rgba(184,146,42,0.05); }
+.btn-check { background: var(--gold); color: var(--ink); padding: 0.85rem 2rem; font-family: var(--sans); font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; border: none; cursor: pointer; border-radius: 4px; transition: background 0.2s; }
+.btn-check:hover { background: #a07820; }
+.checker-result { background: white; border: 1px solid var(--border); border-radius: 8px; padding: 2rem; display: none; }
+.checker-result.show { display: block; animation: fadeUp 0.4s ease forwards; }
+.result-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); gap: 1rem; }
+.result-area-badge { padding: 0.35rem 0.85rem; background: rgba(184,146,42,0.1); border: 1px solid var(--gold); border-radius: 100px; font-size: 11.5px; color: var(--gold); font-weight: 500; letter-spacing: 0.06em; white-space: nowrap; }
+.urgency-badge { padding: 0.35rem 0.85rem; border-radius: 100px; font-size: 11.5px; font-weight: 500; letter-spacing: 0.06em; white-space: nowrap; }
+.urgency-high { background: rgba(139,58,42,0.1); color: var(--rust); border: 1px solid var(--rust); }
+.urgency-medium { background: rgba(184,146,42,0.1); color: #8b6a10; border: 1px solid var(--gold); }
+.urgency-low { background: rgba(60,120,60,0.1); color: #2d6a2d; border: 1px solid #5a9a5a; }
+.result-headline { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; color: var(--ink); margin-bottom: 0.5rem; }
+.result-summary { font-size: 14px; color: var(--muted); line-height: 1.8; margin-bottom: 1.5rem; border-left: 3px solid var(--gold); padding-left: 1rem; font-style: italic; font-family: var(--serif); }
+.result-sections { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem; }
+.result-section { }
+.result-section-title { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.75rem; }
+.result-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.result-list li { font-size: 13px; color: var(--ink); padding-left: 1.2rem; position: relative; line-height: 1.5; }
+.result-list li::before { content: '—'; position: absolute; left: 0; color: var(--gold); }
+.result-statutes { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.5rem; }
+.statute-chip { padding: 0.25rem 0.7rem; background: rgba(26,22,18,0.05); border-radius: 100px; font-size: 11.5px; color: var(--muted); }
+.result-cta { background: var(--rust); border-radius: 4px; padding: 1.25rem 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.result-cta p { font-size: 13.5px; color: var(--ivory); line-height: 1.6; }
+.result-cta strong { display: block; font-size: 14.5px; margin-bottom: 0.2rem; }
+.btn-result-book { background: var(--ivory); color: var(--rust); padding: 0.75rem 1.5rem; font-size: 12.5px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; border: none; cursor: pointer; border-radius: 2px; white-space: nowrap; transition: background 0.15s; }
+.btn-result-book:hover { background: var(--gold-light); }
+.checker-popular { margin-top: 3rem; }
+.popular-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-top: 1.5rem; }
+.popular-card { background: var(--ivory); padding: 1.5rem; cursor: pointer; transition: background 0.2s; }
+.popular-card:hover { background: #f0ebe2; }
+.popular-q { font-size: 13.5px; font-weight: 500; color: var(--ink); margin-bottom: 0.4rem; line-height: 1.4; }
+.popular-area { font-size: 11px; color: var(--gold); letter-spacing: 0.08em; text-transform: uppercase; }
+
+/* ===== FEE GUIDE PAGE ===== */
+.fees-page { padding: 5rem 4rem; }
+.fees-intro { background: var(--ink); padding: 3rem 4rem; border-radius: 8px; margin-bottom: 3rem; }
+.fees-intro .section-label { color: var(--gold); }
+.fees-intro h2 { font-family: var(--serif); font-size: 2rem; font-weight: 600; color: var(--ivory); margin-bottom: 0.75rem; }
+.fees-intro p { font-size: 14px; color: rgba(247,243,237,0.55); max-width: 600px; line-height: 1.8; }
+.fee-calculator { background: white; border: 1px solid var(--border); border-radius: 8px; padding: 2rem; margin-bottom: 2.5rem; }
+.fee-calc-title { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; margin-bottom: 0.4rem; }
+.fee-calc-sub { font-size: 13px; color: var(--muted); margin-bottom: 1.5rem; }
+.calc-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem; align-items: end; }
+.calc-result { background: rgba(184,146,42,0.08); border: 1px solid var(--gold-light); border-radius: 6px; padding: 1.25rem 1.5rem; display: none; }
+.calc-result.show { display: block; }
+.calc-result-label { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 0.5rem; }
+.calc-result-amount { font-family: var(--serif); font-size: 2.2rem; font-weight: 600; color: var(--ink); margin-bottom: 0.3rem; }
+.calc-result-note { font-size: 12px; color: var(--muted); line-height: 1.6; }
+.fees-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.fee-card { border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+.fee-card-header { background: var(--ink); padding: 1.25rem 1.5rem; }
+.fee-card-header h3 { font-family: var(--serif); font-size: 1.1rem; color: var(--ivory); font-weight: 600; }
+.fee-card-header p { font-size: 12px; color: rgba(247,243,237,0.45); margin-top: 0.2rem; }
+.fee-table-wrap { padding: 1.5rem; }
+.fee-table-full { width: 100%; border-collapse: collapse; font-size: 13px; }
+.fee-table-full th { font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); font-weight: 500; padding: 0.5rem 0; border-bottom: 1px solid var(--border); text-align: left; }
+.fee-table-full td { padding: 0.65rem 0; border-bottom: 1px solid var(--border); color: var(--muted); vertical-align: top; line-height: 1.5; }
+.fee-table-full td:last-child { text-align: right; color: var(--ink); font-weight: 500; white-space: nowrap; }
+.fee-table-full tr:last-child td { border-bottom: none; }
+.aro-note { background: rgba(184,146,42,0.06); border-left: 3px solid var(--gold); padding: 0.85rem 1.1rem; font-size: 12.5px; color: var(--muted); line-height: 1.7; margin-top: 1.5rem; border-radius: 0 4px 4px 0; }
+
+/* ===== KISWAHILI TOGGLE ===== */
+.lang-toggle { display: flex; align-items: center; gap: 0.4rem; cursor: pointer; font-size: 12px; color: var(--muted); font-weight: 500; background: none; border: 1px solid var(--border); padding: 0.3rem 0.75rem; border-radius: 100px; transition: all 0.2s; }
+.lang-toggle:hover { border-color: var(--gold); color: var(--gold); }
+.lang-toggle .flag { font-size: 14px; }
+
+/* ===== MOBILE NAV ===== */
+@media (max-width: 900px) {
+  nav { padding: 1rem 1.5rem; }
+  .nav-links { display: none; }
+  .nav-mobile-btn { display: flex; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 0.3rem; }
+  .nav-mobile-btn span { display: block; width: 22px; height: 2px; background: var(--ink); border-radius: 2px; }
+  .nav-mobile-open { display: flex !important; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--ivory); z-index: 200; flex-direction: column; align-items: center; justify-content: center; gap: 2rem; }
+  .nav-mobile-open li a { font-size: 1.5rem !important; letter-spacing: 0 !important; }
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-right { display: none; }
+  .hero-left { padding: 3rem 1.5rem; }
+  .about-strip { grid-template-columns: 1fr; }
+  .about-right { grid-template-columns: 1fr 1fr; }
+  .practice-grid { grid-template-columns: 1fr 1fr; }
+  .process-steps { grid-template-columns: 1fr 1fr; }
+  .testimonial-grid { grid-template-columns: 1fr; }
+  .team-grid { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .blog-card { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .detail-grid { grid-template-columns: 1fr; }
+  .fees-grid { grid-template-columns: 1fr; }
+  .result-sections { grid-template-columns: 1fr; }
+  .calc-grid { grid-template-columns: 1fr; }
+  .cta-banner { flex-direction: column; }
+  .booking-grid { grid-template-columns: 1fr; }
+  .popular-grid { grid-template-columns: 1fr 1fr; }
+  .practice-section, .team-section, .blog-section, .checker-page, .fees-page, .booking-page, .domain-page { padding: 3rem 1.5rem; }
+  .checker-hero, .fees-intro { padding: 2rem 1.5rem; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+  <div class="logo">
+    <span class="logo-name">Ondiek Oginga &amp; Company</span>
+    <span class="logo-tag">Advocates &amp; Legal Consultants · ondiekoginga.co.ke</span>
+  </div>
+  <ul class="nav-links">
+    <li><a onclick="showPage('home')">Home</a></li>
+    <li><a onclick="showPage('practice')">Practice Areas</a></li>
+    <li><a onclick="showPage('team')">Our Team</a></li>
+    <li><a onclick="showPage('blog')">Resources</a></li>
+    <li><a onclick="showPage('checker')">Legal Checker</a></li>
+    <li><a onclick="showPage('fees')">Fee Guide</a></li>
+    <li><a onclick="showPage('booking')" class="nav-cta">Book Consultation</a></li>
+  </ul>
+  <button class="lang-toggle" onclick="toggleLang()" id="lang-btn" title="Switch to Kiswahili"><span class="flag">🇰🇪</span> <span id="lang-label">SW</span></button>
+  <button class="nav-mobile-btn" onclick="toggleMobileNav()" id="mobile-btn"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- ================================================================
+     HOME PAGE
+     ================================================================ -->
+<div id="page-home" class="page active">
+
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-eyebrow fade-in"><span>Kenyan Law &amp; International Practice</span></div>
+      <h1 class="hero-headline fade-in">Rooted in Kenyan law.<br>Reaching <em>beyond borders.</em></h1>
+      <p class="hero-sub fade-in">Ondiek Oginga &amp; Company, Advocates is a virtual law firm delivering rigorous, accessible legal services to individuals, families, and businesses across Kenya and the diaspora.</p>
+      <div class="hero-actions fade-in">
+        <button class="btn-primary" onclick="showPage('booking')">Book a Consultation</button>
+        <button class="btn-ghost" onclick="showPage('practice')">Our Services →</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card">
+        <p class="hero-card-title">Our Practice Areas</p>
+        <div class="practice-pills">
+          <span class="pill" onclick="showPractice('family')">Family Law</span>
+          <span class="pill" onclick="showPractice('succession')">Succession</span>
+          <span class="pill" onclick="showPractice('corporate')">Corporate &amp; Commercial</span>
+          <span class="pill" onclick="showPractice('immigration')">Immigration</span>
+          <span class="pill" onclick="showPractice('hr')">Human Rights</span>
+          <span class="pill" onclick="showPractice('employment')">Employment</span>
+          <span class="pill" onclick="showPractice('conveyancing')">Conveyancing</span>
+          <span class="pill" onclick="showPractice('cyber')">Cyber Law</span>
+          <span class="pill" onclick="showPractice('criminal')">Criminal Defence</span>
+          <span class="pill" onclick="showPractice('defamation')">Defamation</span>
+        </div>
+        <div class="hero-stat-row">
+          <div class="hero-stat"><span class="stat-num">47</span><span class="stat-label">Counties Covered</span></div>
+          <div class="hero-stat"><span class="stat-num">24h</span><span class="stat-label">Response Time</span></div>
+          <div class="hero-stat"><span class="stat-num">10+</span><span class="stat-label">Practice Areas</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-bar">
+    <div class="marquee-inner">
+      <span>Family Law</span><span>Succession &amp; Estates</span><span>Corporate Law</span>
+      <span>Immigration</span><span>Human Rights</span><span>Employment Law</span>
+      <span>Conveyancing</span><span>Cyber Law</span><span>Criminal Defence</span><span>Defamation</span>
+      <span>Family Law</span><span>Succession &amp; Estates</span><span>Corporate Law</span>
+      <span>Immigration</span><span>Human Rights</span><span>Employment Law</span>
+      <span>Conveyancing</span><span>Cyber Law</span><span>Criminal Defence</span><span>Defamation</span>
+    </div>
+  </div>
+
+  <section class="about-strip">
+    <div class="about-left">
+      <p class="section-label">Who We Are</p>
+      <h2 class="section-heading">Law that speaks<br><em>your language.</em></h2>
+      <p class="about-body">Ondiek Oginga &amp; Company brings together deep expertise in Kenyan jurisprudence and an international outlook. We exist to make quality legal representation available — not just to the few who can afford city-centre retainers, but to every Kenyan who deserves competent counsel.</p>
+    </div>
+    <div class="about-right">
+      <div class="value-cell"><div class="value-num">01</div><div class="value-title">Transparent Pricing</div><div class="value-desc">Clear fee structures with no hidden costs. Affordable without compromising on rigour.</div></div>
+      <div class="value-cell"><div class="value-num">02</div><div class="value-title">Virtual First</div><div class="value-desc">Full legal services delivered remotely — consultations, filings, and representation handled digitally.</div></div>
+      <div class="value-cell"><div class="value-num">03</div><div class="value-title">Kenyan Rooted</div><div class="value-desc">Deep expertise in Kenyan statutes, courts, and case law — from Magistrates' Court to the Supreme Court.</div></div>
+      <div class="value-cell"><div class="value-num">04</div><div class="value-title">Global Reach</div><div class="value-desc">Immigration, diaspora succession, and cross-border commercial matters handled with international precision.</div></div>
+    </div>
+  </section>
+
+  <section class="practice-section">
+    <div class="section-header">
+      <div><p class="section-label">What We Do</p><h2 class="section-heading" style="margin-bottom:0">Practice Areas</h2></div>
+      <button class="btn-ghost" style="color:var(--muted);font-size:12px" onclick="showPage('practice')">View All →</button>
+    </div>
+    <div class="practice-grid">
+      <div class="practice-card" onclick="showPractice('family')"><div class="practice-icon">⚖</div><div class="practice-title">Family Law</div><div class="practice-desc">Divorce, custody, maintenance, adoption, and children's rights under the Children Act 2022.</div><div class="practice-link">Read More →</div></div>
+      <div class="practice-card" onclick="showPractice('succession')"><div class="practice-icon">🏛</div><div class="practice-title">Succession &amp; Estates</div><div class="practice-desc">Estate administration, contested grants, wills, and protection of beneficiaries under the Law of Succession Act.</div><div class="practice-link">Read More →</div></div>
+      <div class="practice-card" onclick="showPractice('corporate')"><div class="practice-icon">📋</div><div class="practice-title">Corporate &amp; Commercial</div><div class="practice-desc">Company formation, contracts, shareholder agreements, and business advisory for SMEs and investors.</div><div class="practice-link">Read More →</div></div>
+      <div class="practice-card" onclick="showPractice('immigration')"><div class="practice-icon">✈</div><div class="practice-title">Immigration</div><div class="practice-desc">Work permits, residency, citizenship, and diaspora legal services — from Nairobi to the world.</div><div class="practice-link">Read More →</div></div>
+      <div class="practice-card" onclick="showPractice('employment')"><div class="practice-icon">👔</div><div class="practice-title">Employment Law</div><div class="practice-desc">Wrongful dismissal, ELRC representation, employment contracts, and HR compliance.</div><div class="practice-link">Read More →</div></div>
+      <div class="practice-card" onclick="showPractice('criminal')"><div class="practice-icon">🛡</div><div class="practice-title">Criminal Defence</div><div class="practice-desc">Bail applications, trial representation, appeals, and constitutional rights protection.</div><div class="practice-link">Read More →</div></div>
+    </div>
+
+  <div style="margin-top:2rem;background:var(--ink);padding:2rem 2.5rem;border-radius:6px;display:flex;align-items:center;justify-content:space-between;gap:2rem">
+    <div>
+      <p style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:0.5rem">New Feature</p>
+      <h3 style="font-family:var(--serif);font-size:1.3rem;font-weight:600;color:var(--ivory);margin-bottom:0.4rem">Not sure which area applies to you?</h3>
+      <p style="font-size:13px;color:rgba(247,243,237,0.5);max-width:500px">Try our Legal Situation Checker — describe your problem in plain language and our system identifies the relevant Kenyan law, your rights, and your options instantly.</p>
+    </div>
+    <button onclick="showPage('checker')" style="background:var(--gold);color:var(--ink);padding:0.85rem 1.75rem;font-family:var(--sans);font-size:12.5px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;border:none;cursor:pointer;border-radius:2px;white-space:nowrap;flex-shrink:0">Try the Checker →</button>
+  </div>
+  </section>
+
+  <section class="process-section">
+    <p class="section-label">How It Works</p>
+    <h2 class="section-heading">From first question to final outcome.</h2>
+    <div class="process-steps">
+      <div class="step"><div class="step-num">01</div><div class="step-title">Book a Consultation</div><div class="step-desc">Schedule online or via WhatsApp. Consultations are structured and focused on your specific situation.</div></div>
+      <div class="step"><div class="step-num">02</div><div class="step-title">Case Assessment</div><div class="step-desc">We evaluate your matter, advise on legal options, and provide a transparent fee estimate — no obligation.</div></div>
+      <div class="step"><div class="step-num">03</div><div class="step-title">Engagement &amp; Action</div><div class="step-desc">We handle all drafting, filings, negotiations, and court appearances on your behalf — remotely or in person.</div></div>
+      <div class="step"><div class="step-num">04</div><div class="step-title">Resolution</div><div class="step-desc">You receive timely updates, final documents, and follow-up advisory as your matter concludes.</div></div>
+    </div>
+  </section>
+
+  <section class="testimonial-section">
+    <p class="section-label">Client Voices</p>
+    <h2 class="section-heading">What our clients say.</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card"><div class="quote-mark">"</div><p class="quote-text">They handled my succession dispute with clarity and professionalism. The estate had been contested for years — Ondiek Oginga resolved it in months.</p><div class="quote-author">M.W. — Estate Client, Kisumu</div></div>
+      <div class="testimonial-card"><div class="quote-mark">"</div><p class="quote-text">As an SME owner, I finally have legal counsel I can afford and actually reach. My contracts are watertight because of them.</p><div class="quote-author">J.O. — Business Owner, Nairobi</div></div>
+      <div class="testimonial-card"><div class="quote-mark">"</div><p class="quote-text">I was wrongfully dismissed and didn't know where to turn. They took my ELRC case seriously and we won. I'm deeply grateful.</p><div class="quote-author">A.K. — Employment Client, Mombasa</div></div>
+    </div>
+  </section>
+
+
+  <section style="padding:5rem 4rem;background:#f0ebe2;border-bottom:1px solid var(--border)">
+    <p class="section-label">Track Record</p>
+    <h2 class="section-heading">Selected matter outcomes.</h2>
+    <p style="font-size:14px;color:var(--muted);max-width:580px;margin-top:-0.5rem;margin-bottom:2.5rem">Anonymised summaries of resolved matters — published with client consent. Names and identifying details are withheld to protect client confidentiality.</p>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border)">
+      <div style="background:var(--ivory);padding:2rem 1.75rem">
+        <div style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:0.75rem">Employment · ELRC Nairobi</div>
+        <div style="font-family:var(--serif);font-size:1.1rem;font-weight:600;margin-bottom:0.65rem">Unfair Dismissal — Full Compensation Awarded</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.75">Client dismissed by text message after 4 years of service with no hearing. ELRC awarded 4 months' salary plus terminal dues after employer failed to demonstrate procedural fairness.</p>
+      </div>
+      <div style="background:var(--ivory);padding:2rem 1.75rem">
+        <div style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:0.75rem">Succession · High Court</div>
+        <div style="font-family:var(--serif);font-size:1.1rem;font-weight:600;margin-bottom:0.65rem">Fraudulent Grant Revoked, Estate Restored</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.75">Stepparent obtained letters of administration without notifying deceased's children. We successfully revoked the grant under s.76 Law of Succession Act and secured distribution to rightful beneficiaries.</p>
+      </div>
+      <div style="background:var(--ivory);padding:2rem 1.75rem">
+        <div style="font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:0.75rem">Defamation · High Court</div>
+        <div style="font-family:var(--serif);font-size:1.1rem;font-weight:600;margin-bottom:0.65rem">Online Defamation — Retraction &amp; Damages</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.75">Client targeted by sustained social media campaign of false allegations. Cease and desist letter secured retraction within 48 hours. Subsequent suit settled for substantial damages before trial.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:5rem 4rem;border-bottom:1px solid var(--border)">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center">
+      <div>
+        <p class="section-label">Why Virtual?</p>
+        <h2 class="section-heading">Quality legal counsel<br>without the <em>city-centre premium.</em></h2>
+        <p style="font-size:14px;color:var(--muted);line-height:1.85;margin-bottom:1.5rem">A virtual law firm is not a compromise — it is a smarter model. We eliminate unnecessary overheads (physical offices, large support staff) and pass those savings to our clients through lower fees and faster turnaround. You get the same rigour, the same court appearances, and the same advocate-client privilege — from wherever you are in Kenya or the world.</p>
+        <div style="display:flex;gap:2.5rem;padding-top:1.5rem;border-top:1px solid var(--border)">
+          <div><div style="font-family:var(--serif);font-size:2rem;font-weight:600;color:var(--gold)">47</div><div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em">Counties</div></div>
+          <div><div style="font-family:var(--serif);font-size:2rem;font-weight:600;color:var(--gold)">24h</div><div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em">Response</div></div>
+          <div><div style="font-family:var(--serif);font-size:2rem;font-weight:600;color:var(--gold)">3</div><div style="font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em">Court Levels</div></div>
+        </div>
+      </div>
+      <div style="background:var(--ink);border-radius:8px;height:320px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;cursor:pointer" onclick="alert('Replace this block with your firm introduction video. Recommended: 90 seconds, plain English, mobile-shot is fine.')">
+        <div style="position:absolute;inset:0;background:rgba(184,146,42,0.08)"></div>
+        <div style="text-align:center;position:relative;z-index:1">
+          <div style="width:64px;height:64px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.5rem">▶</div>
+          <div style="font-family:var(--serif);font-size:1.1rem;color:var(--ivory);font-weight:600">Meet the Firm</div>
+          <div style="font-size:12px;color:rgba(247,243,237,0.45);margin-top:0.4rem">Replace with your introduction video</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div>
+      <p class="section-label" style="color:rgba(247,243,237,0.6)">Ready to Begin?</p>
+      <h2 class="cta-heading">Your legal matter deserves expert attention — not a waiting list.</h2>
+    </div>
+    <button class="btn-cta" onclick="showPage('booking')">Book a Free Consultation →</button>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="logo"><span class="logo-name">Ondiek Oginga &amp; Co.</span><span class="logo-tag">Advocates &amp; Legal Consultants</span></div>
+        <p>A virtual law firm delivering accessible, professional legal services grounded in Kenyan law and informed by international best practice. ondiekoginga.co.ke</p>
+      </div>
+      <div class="footer-col">
+        <h4>Practice Areas</h4>
+        <ul>
+          <li><a onclick="showPractice('family')">Family Law</a></li>
+          <li><a onclick="showPractice('succession')">Succession</a></li>
+          <li><a onclick="showPractice('corporate')">Corporate Law</a></li>
+          <li><a onclick="showPractice('immigration')">Immigration</a></li>
+          <li><a onclick="showPractice('employment')">Employment</a></li>
+          <li><a onclick="showPractice('cyber')">Cyber Law</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Firm</h4>
+        <ul>
+          <li><a onclick="showPage('team')">About Us</a></li>
+          <li><a onclick="showPage('team')">Our Team</a></li>
+          <li><a onclick="showPage('blog')">Legal Resources</a></li>
+          <li><a onclick="showPage('blog')">Blog</a></li>
+          <li><a onclick="showPage('checker')">Legal Situation Checker</a></li>
+          <li><a onclick="showPage('fees')">Fee Guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a onclick="showPage('booking')">Book Consultation</a></li>
+          <li><a>WhatsApp: +254 700 000 000</a></li>
+          <li><a>info@ondiekoginga.co.ke</a></li>
+          <li><a>Nairobi, Kenya</a></li>
+          <li><a>Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Ondiek Oginga &amp; Company, Advocates. All rights reserved.</span>
+      <span class="lsk-badge">Regulated by the Law Society of Kenya</span>
+    </div>
+  </footer>
+</div>
+
+<!-- ================================================================
+     PRACTICE AREAS PAGE
+     ================================================================ -->
+<div id="page-practice" class="page">
+  <div id="practice-list-view">
+    <section class="practice-section">
+      <div class="section-header">
+        <div><p class="section-label">Our Expertise</p><h2 class="section-heading" style="margin-bottom:0">All Practice Areas</h2></div>
+        <button class="btn-ghost" style="color:var(--muted);font-size:12px" onclick="showPage('home')">← Back to Home</button>
+      </div>
+      <div class="practice-grid">
+        <div class="practice-card" onclick="showPractice('family')"><div class="practice-icon">⚖</div><div class="practice-title">Family Law</div><div class="practice-desc">Divorce, custody, maintenance, adoption, and children's rights.</div><div class="practice-link">Read More →</div></div>
+        <div class="practice-card" onclick="showPractice('succession')"><div class="practice-icon">🏛</div><div class="practice-title">Succession &amp; Estates</div><div class="practice-desc">Estate administration, contested grants, wills, and beneficiary protection.</div><div class="practice-link">Read More →</div></div>
+        <div class="practice-card" onclick="showPractice('corporate')"><div class="practice-icon">📋</div><div class="practice-title">Corporate &amp; Commercial</div><div class="practice-desc">Company formation, contracts, shareholder agreements, and business advisory.</div><div class="practice-link">Read More →</div></div>
+        <div class="practice-card" onclick="showPractice('immigration')"><div class="practice-icon">✈</div><div class="practice-title">Immigration</div><div class="practice-desc">Work permits, residency, citizenship, and diaspora legal services.</div><div class="practice-link">Read More →</div></div>
+        <div class="practice-card" onclick="showPractice('hr')"><div class="practice-icon">🌍</div><div class="practice-title">Human Rights</div><div class="practice-desc">Constitutional litigation, KNCHR engagement, and fundamental rights protection.</div><div class="practice-link">Read More →</div></div>
+        <div class="practice-card" onclick="showPractice('employment')"><div class="practice-icon">👔</div><div class="practice-title">Employment Law</div><div class="practice-desc">Wrongful dismissal, ELRC representation, and employment compliance.</div><div class="practice-link">Read More →</div></div>
+        <div class="practice-card" onclick="showPractice('conveyancing')"><div class="practice-icon">🏠</div><div class="practice-title">Conveyancing</div><div class="practice-desc">Land transfers, title due diligence, cautions, and charge registrations.</div><div class="practice-link">Read More →</div></div>
+        <div class="practice-card" onclick="showPractice('cyber')"><div class="practice-icon">🔒</div><div class="practice-title">Cyber Law</div><div class="practice-desc">CMCA 2018 matters, data privacy, online harassment, and digital fraud.</div><div class="practice-link">Read More →</div></div>
+        <div class="practice-card" onclick="showPractice('criminal')"><div class="practice-icon">🛡</div><div class="practice-title">Criminal Defence</div><div class="practice-desc">Bail applications, trial defence, appeals, and constitutional rights protection.</div><div class="practice-link">Read More →</div></div>
+        <div class="practice-card" onclick="showPractice('defamation')"><div class="practice-icon">📰</div><div class="practice-title">Defamation</div><div class="practice-desc">Libel, slander, online defamation, and reputation damage under the Defamation Act.</div><div class="practice-link">Read More →</div></div>
+      </div>
+    </section>
+  </div>
+  <div id="practice-detail-view" style="display:none">
+    <div class="practice-detail">
+      <button class="back-btn" onclick="hidePracticeDetail()">← Back to Practice Areas</button>
+      <div class="detail-grid">
+        <div>
+          <p class="detail-label" id="detail-label"></p>
+          <h2 class="detail-headline" id="detail-headline"></h2>
+          <p class="detail-intro" id="detail-intro"></p>
+          <div class="detail-body" id="detail-body"></div>
+          <h3 class="detail-services-title">What We Handle</h3>
+          <ul class="service-list" id="detail-services"></ul>
+        </div>
+        <div class="detail-sidebar">
+          <div class="sidebar-card">
+            <div class="sidebar-card-title">Ready to discuss your matter?</div>
+            <p>Initial consultations are available virtually, by phone, or via WhatsApp. We respond within 24 hours.</p>
+            <button class="sidebar-cta" onclick="showPage('booking')">Book a Consultation →</button>
+          </div>
+          <div class="sidebar-card">
+            <div class="sidebar-card-title">Relevant Statutes</div>
+            <ul class="statute-list" id="detail-statutes"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================
+     TEAM PAGE
+     ================================================================ -->
+<div id="page-team" class="page">
+  <section class="team-section">
+    <p class="section-label">The Firm</p>
+    <h2 class="section-heading">Meet the advocates<br>behind your matter.</h2>
+    <p style="color:var(--muted);font-size:14px;max-width:580px;margin-top:-0.5rem">Every matter at Ondiek Oginga &amp; Company is handled by qualified advocates with deep subject-matter expertise. We do not pass your file to unsupervised clerks.</p>
+
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar" data-initials="OO"></div>
+        <div class="team-info">
+          <div class="team-name">Ondiek Oginga</div>
+          <div class="team-title">Founding Partner &amp; Lead Advocate</div>
+          <p class="team-bio">A seasoned advocate with extensive experience across multiple practice areas, Ondiek Oginga founded the firm with a clear mandate: to make rigorous legal representation accessible to every Kenyan, regardless of geography or income level. He appears regularly before the Magistrates' Courts, High Court, and Employment and Labour Relations Court.</p>
+          <div class="team-areas">
+            <span class="team-pill">Family Law</span>
+            <span class="team-pill">Succession</span>
+            <span class="team-pill">Employment</span>
+            <span class="team-pill">Criminal Defence</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-avatar" data-initials="CA"></div>
+        <div class="team-info">
+          <div class="team-name">Corporate &amp; Commercial Team</div>
+          <div class="team-title">Corporate Practice</div>
+          <p class="team-bio">Our corporate and commercial practice is led by advocates with expertise in the Companies Act 2015, procurement law under PPADA 2015, and cross-border investment structuring. We advise SMEs, NGOs, and foreign investors on entity formation, governance, and commercial contracts.</p>
+          <div class="team-areas">
+            <span class="team-pill">Corporate Law</span>
+            <span class="team-pill">Conveyancing</span>
+            <span class="team-pill">Immigration</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <div class="team-avatar" data-initials="DR"></div>
+        <div class="team-info">
+          <div class="team-name">Digital &amp; Rights Team</div>
+          <div class="team-title">Cyber, Defamation &amp; Human Rights</div>
+          <p class="team-bio">Our digital rights practice handles matters under the Computer Misuse and Cybercrimes Act 2018 and the Data Protection Act 2019. We are among the few Kenyan firms tracking the evolving jurisprudence on cyber offences, online defamation, and the constitutional right to privacy in the digital age.</p>
+          <div class="team-areas">
+            <span class="team-pill">Cyber Law</span>
+            <span class="team-pill">Defamation</span>
+            <span class="team-pill">Human Rights</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="values-strip">
+      <p class="section-label" style="color:var(--gold)">Our Commitments</p>
+      <h2 class="section-heading" style="color:var(--ivory)">What we stand for.</h2>
+      <div class="values-grid">
+        <div class="value-item">
+          <div class="value-item-icon">⚖</div>
+          <div class="value-item-title">Integrity</div>
+          <div class="value-item-desc">We advise honestly — including when the honest answer is that you do not have a strong case. We do not take instructions we cannot perform ethically.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-item-icon">🎯</div>
+          <div class="value-item-title">Precision</div>
+          <div class="value-item-desc">Legal outcomes turn on details. We read every document, cite every authority, and anticipate every counterargument before you step into court.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-item-icon">🌍</div>
+          <div class="value-item-title">Accessibility</div>
+          <div class="value-item-desc">Quality legal counsel should not be a privilege. Our virtual model and transparent pricing reflect a genuine commitment to serving every Kenyan.</div>
+        </div>
+        <div class="value-item">
+          <div class="value-item-icon">🔒</div>
+          <div class="value-item-title">Confidentiality</div>
+          <div class="value-item-desc">Advocate-client privilege is absolute at this firm. Every communication, document, and instruction is treated with the strictest confidentiality.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div>
+      <p class="section-label" style="color:rgba(247,243,237,0.6)">Work With Us</p>
+      <h2 class="cta-heading">Ready to work with an advocate who takes your matter seriously?</h2>
+    </div>
+    <button class="btn-cta" onclick="showPage('booking')">Book a Consultation →</button>
+  </section>
+</div>
+
+<!-- ================================================================
+     BLOG / RESOURCES PAGE
+     ================================================================ -->
+<div id="page-blog" class="page">
+  <div id="blog-list-view">
+    <section class="blog-section">
+      <p class="section-label">Legal Resources</p>
+      <h2 class="section-heading">Insights from our advocates.</h2>
+      <p style="color:var(--muted);font-size:14px;max-width:560px;margin-top:-0.5rem;margin-bottom:0">Practical commentary on Kenyan law — written to be understood, not to impress other lawyers.</p>
+
+      <div class="blog-grid">
+        <div class="blog-main">
+          <div class="blog-card featured" onclick="showPost('children-act')">
+            <div class="blog-card-img"><span class="blog-card-img-symbol">§</span></div>
+            <div class="blog-card-content">
+              <span class="blog-cat">Family Law</span>
+              <div class="blog-title">What the Children Act 2022 Changes for Custody and Maintenance in Kenya</div>
+              <p class="blog-excerpt">The Children Act 2022 replaced the 2001 Act and introduced significant changes to how Kenyan courts determine custody, maintenance, and parental responsibility. Here is what every parent needs to know.</p>
+              <div class="blog-meta">By Ondiek Oginga &amp; Company · July 2025 · 8 min read</div>
+            </div>
+          </div>
+
+          <div class="blog-card" onclick="showPost('cmca')">
+            <div class="blog-card-img"><span class="blog-card-img-symbol">🔒</span></div>
+            <div class="blog-card-content">
+              <span class="blog-cat">Cyber Law</span>
+              <div class="blog-title">The CMCA 2018 and You: What Counts as Cyber Harassment Under Kenyan Law</div>
+              <p class="blog-excerpt">Section 27 of the Computer Misuse and Cybercrimes Act 2018 criminalises cyber harassment, but what exactly does that mean — and what can victims do?</p>
+              <div class="blog-meta">By Ondiek Oginga &amp; Company · June 2025 · 6 min read</div>
+            </div>
+          </div>
+
+          <div class="blog-card" onclick="showPost('succession-fraud')">
+            <div class="blog-card-img"><span class="blog-card-img-symbol">🏛</span></div>
+            <div class="blog-card-content">
+              <span class="blog-cat">Succession</span>
+              <div class="blog-title">Succession Fraud in Kenya: How Grants Are Obtained Fraudulently — and How to Fight Back</div>
+              <p class="blog-excerpt">Fraudulently obtained grants of administration are more common than most families realise. We explain the warning signs and the legal remedies available under the Law of Succession Act.</p>
+              <div class="blog-meta">By Ondiek Oginga &amp; Company · May 2025 · 7 min read</div>
+            </div>
+          </div>
+
+          <div class="blog-card" onclick="showPost('employment-dismissal')">
+            <div class="blog-card-img"><span class="blog-card-img-symbol">👔</span></div>
+            <div class="blog-card-content">
+              <span class="blog-cat">Employment Law</span>
+              <div class="blog-title">Unfair Dismissal in Kenya: What the Employment Act 2007 Actually Requires</div>
+              <p class="blog-excerpt">Many Kenyan employees are dismissed without a fair hearing or valid reason. The Employment Act 2007 and ELRC case law set a high bar for lawful termination — here is what you need to know.</p>
+              <div class="blog-meta">By Ondiek Oginga &amp; Company · April 2025 · 7 min read</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-sidebar">
+          <div class="sidebar-widget">
+            <div class="widget-title">Browse by Practice Area</div>
+            <ul class="widget-list">
+              <li onclick="showPost('children-act')">Family &amp; Children Law</li>
+              <li onclick="showPost('succession-fraud')">Succession &amp; Estates</li>
+              <li>Corporate &amp; Commercial</li>
+              <li>Immigration</li>
+              <li onclick="showPost('employment-dismissal')">Employment Law</li>
+              <li>Conveyancing</li>
+              <li onclick="showPost('cmca')">Cyber Law</li>
+              <li>Criminal Defence</li>
+              <li>Defamation</li>
+            </ul>
+          </div>
+          <div class="sidebar-widget">
+            <div class="widget-title">Need legal advice?</div>
+            <p style="font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:1rem">Our blog provides general legal information, not advice. For advice tailored to your situation, book a consultation.</p>
+            <button class="btn-primary" style="width:100%;text-align:center" onclick="showPage('booking')">Book a Consultation</button>
+          </div>
+          <div class="sidebar-widget">
+            <div class="widget-title">Popular Tags</div>
+            <div class="widget-tag-cloud">
+              <span class="widget-tag">Children Act 2022</span>
+              <span class="widget-tag">CMCA 2018</span>
+              <span class="widget-tag">ELRC</span>
+              <span class="widget-tag">Succession</span>
+              <span class="widget-tag">Defamation</span>
+              <span class="widget-tag">Data Protection</span>
+              <span class="widget-tag">Conveyancing</span>
+              <span class="widget-tag">Immigration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- BLOG POST DETAIL -->
+  <div id="blog-post-view" style="display:none">
+    <div class="blog-post-detail">
+      <button class="back-btn" onclick="hideBlogPost()">← Back to Resources</button>
+      <div id="post-content"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================================================
+     BOOKING PAGE
+     ================================================================ -->
+<div id="page-booking" class="page">
+  <div class="booking-page">
+    <p class="section-label">Get Legal Help</p>
+    <h2 class="section-heading">Book a Consultation</h2>
+    <p style="color:var(--muted);font-size:14px;margin-top:0.5rem;max-width:560px">Complete the form below and a member of our team will confirm your appointment within 24 hours. Consultations are conducted by phone, Zoom, WhatsApp, or in person at our Nairobi office.</p>
+
+    <div class="booking-grid">
+      <div>
+        <div class="booking-form" id="booking-form">
+          <div class="form-row">
+            <div class="form-group"><label class="form-label">First Name *</label><input type="text" class="form-input" placeholder="John" id="f-fname"></div>
+            <div class="form-group"><label class="form-label">Last Name *</label><input type="text" class="form-input" placeholder="Otieno" id="f-lname"></div>
+          </div>
+          <div class="form-group"><label class="form-label">Email Address *</label><input type="email" class="form-input" placeholder="john@example.com" id="f-email"></div>
+          <div class="form-group"><label class="form-label">Phone / WhatsApp *</label><input type="tel" class="form-input" placeholder="+254 7XX XXX XXX" id="f-phone"></div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Practice Area *</label>
+              <select class="form-select" id="f-area">
+                <option value="">Select area...</option>
+                <option>Family Law</option><option>Succession &amp; Estates</option>
+                <option>Corporate &amp; Commercial</option><option>Immigration</option>
+                <option>Human Rights</option><option>Employment Law</option>
+                <option>Conveyancing</option><option>Cyber Law</option>
+                <option>Criminal Defence</option><option>Defamation</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Preferred Method *</label>
+              <select class="form-select" id="f-method">
+                <option value="">Select...</option>
+                <option>Phone Call</option><option>WhatsApp</option>
+                <option>Zoom / Video Call</option><option>In-Person (Nairobi)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group"><label class="form-label">Preferred Date &amp; Time</label><input type="datetime-local" class="form-input" id="f-datetime"></div>
+          <div class="form-group">
+            <label class="form-label">Brief Description of Your Matter *</label>
+            <textarea class="form-textarea" placeholder="Please briefly describe your legal matter. All information is treated as strictly confidential under advocate-client privilege." id="f-desc"></textarea>
+          </div>
+          <button class="btn-submit" onclick="submitBooking()">Submit Consultation Request →</button>
+        </div>
+        <div class="success-msg" id="success-msg">
+          ✓ &nbsp;<strong>Thank you — your request has been received.</strong><br><br>
+          A member of the Ondiek Oginga &amp; Company team will contact you within 24 hours to confirm your consultation date and time.<br><br>
+          All information shared is treated as strictly confidential under advocate-client privilege.
+        </div>
+      </div>
+
+      <div class="booking-info">
+        <div class="info-card">
+          <div class="info-card-title">Consultation Information</div>
+          <div class="info-item"><span class="info-icon">◉</span><span>Initial consultations are <strong>30–45 minutes</strong> and focused entirely on your matter.</span></div>
+          <div class="info-item"><span class="info-icon">◉</span><span>Advocate-client privilege applies from the <strong>very first contact</strong>.</span></div>
+          <div class="info-item"><span class="info-icon">◉</span><span>We serve clients across <strong>all 47 counties</strong> and internationally.</span></div>
+          <div class="info-item"><span class="info-icon">◉</span><span>Consultations available in <strong>English or Kiswahili</strong>.</span></div>
+          <div class="info-item"><span class="info-icon">◉</span><span>Payment via <strong>M-Pesa, bank transfer, or card</strong>.</span></div>
+        </div>
+        <div class="info-card">
+          <div class="info-card-title">Consultation Fees</div>
+          <table class="fee-table">
+            <tr><td>Initial Consultation (30 min)</td><td>KES 2,000</td></tr>
+            <tr><td>Extended Consultation (60 min)</td><td>KES 3,500</td></tr>
+            <tr><td>Diaspora / International</td><td>USD 30</td></tr>
+            <tr><td>Urgent Same-Day</td><td>KES 5,000</td></tr>
+          </table>
+          <p style="font-size:12px;color:var(--muted);margin-top:0.85rem;line-height:1.6">Full fee structures are discussed and agreed before any engagement commences. No hidden charges.</p>
+        </div>
+        <div class="info-card">
+          <div class="info-card-title">Reach Us Directly</div>
+          <div class="info-item"><span class="info-icon">◉</span><span>WhatsApp: +254 700 000 000</span></div>
+          <div class="info-item"><span class="info-icon">◉</span><span>Email: info@ondiekoginga.co.ke</span></div>
+          <div class="info-item"><span class="info-icon">◉</span><span>Hours: Mon–Fri, 8:00am–6:00pm EAT</span></div>
+          <div class="info-item"><span class="info-icon">◉</span><span>Emergencies: Available 24/7 via WhatsApp</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="page-domain-removed" style="display:none"><div class="domain-steps">
+      <div class="domain-step">
+        <div class="domain-step-num">01</div>
+        <div>
+          <div class="domain-step-title">Register ondiekoginga.co.ke</div>
+          <div class="domain-step-desc">Your domain name is your firm's permanent address online. The <strong>.co.ke</strong> extension signals Kenyan legitimacy and is preferred by clients and institutions. Register only through KENIC-accredited registrars — unlicensed registrars have no legal standing to manage .co.ke domains.</div>
+        </div>
+        <div class="domain-step-action">
+          <strong>Recommended KENIC Registrars</strong>
+          <div class="option-pills">
+            <span class="option-pill rec">Kenya Website Experts</span>
+            <span class="option-pill rec">Truehost Kenya</span>
+            <span class="option-pill">Hostpinnacle</span>
+            <span class="option-pill">WoHost Kenya</span>
+          </div>
+          <div class="cost-badge">KES 1,500–2,500 / year</div>
+          <div style="margin-top:0.6rem;font-size:12.5px;color:var(--muted)">URL to register: <strong>ondiekoginga.co.ke</strong></div>
+        </div>
+      </div>
+
+      <div class="domain-step">
+        <div class="domain-step-num">02</div>
+        <div>
+          <div class="domain-step-title">Purchase a Hosting Plan</div>
+          <div class="domain-step-desc">For a virtual law firm website, shared cPanel hosting is sufficient and cost-effective. You do not need a VPS or dedicated server. Choose a host with Kenyan data centre presence for better local load speeds, and ensure they offer free SSL and email hosting.</div>
+        </div>
+        <div class="domain-step-action">
+          <strong>Recommended Hosts</strong>
+          <div class="option-pills">
+            <span class="option-pill rec">Truehost Kenya (local)</span>
+            <span class="option-pill rec">Kenya Website Experts</span>
+            <span class="option-pill">Hostinger (global)</span>
+            <span class="option-pill">Namecheap</span>
+          </div>
+          <div class="cost-badge">KES 3,000–7,000 / year</div>
+        </div>
+      </div>
+
+      <div class="domain-step">
+        <div class="domain-step-num">03</div>
+        <div>
+          <div class="domain-step-title">Set Up Professional Email</div>
+          <div class="domain-step-desc">A branded email address is non-negotiable for a law firm. Create at minimum: <em>info@ondiekoginga.co.ke</em> and <em>oginga@ondiekoginga.co.ke</em>. Most cPanel hosts include email with hosting. Alternatively, connect your domain to Google Workspace for a more robust solution.</div>
+        </div>
+        <div class="domain-step-action">
+          <strong>Options (pick one)</strong>
+          <div class="option-pills">
+            <span class="option-pill rec">cPanel Webmail (free with host)</span>
+            <span class="option-pill">Zoho Mail Free Tier</span>
+            <span class="option-pill">Google Workspace (USD 6/mo)</span>
+          </div>
+          <div class="cost-badge">Free – USD 6/month</div>
+        </div>
+      </div>
+
+      <div class="domain-step">
+        <div class="domain-step-num">04</div>
+        <div>
+          <div class="domain-step-title">Upload This Website File</div>
+          <div class="domain-step-desc">The file you downloaded (<em>ondiekoginga.html</em>) is your complete website. Rename it to <strong>index.html</strong> before uploading. Then log into your host's cPanel, open File Manager, navigate to the <em>public_html</em> folder, and upload the file. Your site is now live.</div>
+        </div>
+        <div class="domain-step-action">
+          <strong>Upload Methods</strong>
+          <div class="option-pills">
+            <span class="option-pill rec">cPanel File Manager (easiest)</span>
+            <span class="option-pill">FileZilla FTP Client</span>
+            <span class="option-pill">SSH / Terminal</span>
+          </div>
+          <div style="margin-top:0.5rem;font-size:12.5px;color:var(--muted)">File to upload: <strong>index.html</strong> → into <strong>public_html/</strong></div>
+        </div>
+      </div>
+
+      <div class="domain-step">
+        <div class="domain-step-num">05</div>
+        <div>
+          <div class="domain-step-title">Activate Free SSL Certificate</div>
+          <div class="domain-step-desc">SSL is mandatory — it provides the padlock icon in browsers, encrypts client data, and is required for any firm collecting personal information online. Non-SSL sites are flagged as "Not Secure" by Chrome, which will cost you client trust immediately.</div>
+        </div>
+        <div class="domain-step-action">
+          <strong>How to Enable</strong>
+          <div class="option-pills">
+            <span class="option-pill rec">AutoSSL in cPanel (1-click)</span>
+            <span class="option-pill">Let's Encrypt via cPanel</span>
+          </div>
+          <div class="cost-badge">Free</div>
+          <div style="margin-top:0.5rem;font-size:12.5px;color:var(--muted)">After SSL: your site loads as <strong>https://ondiekoginga.co.ke</strong></div>
+        </div>
+      </div>
+
+      <div class="domain-step">
+        <div class="domain-step-num">06</div>
+        <div>
+          <div class="domain-step-title">WhatsApp Business &amp; Google My Business</div>
+          <div class="domain-step-desc">Download WhatsApp Business and create a profile under "Ondiek Oginga &amp; Company, Advocates" with your firm email, description, and hours. Then go to <em>business.google.com</em> and claim/create your Google Business listing. This puts your firm on Google Maps and local search — free, high-impact visibility.</div>
+        </div>
+        <div class="domain-step-action">
+          <strong>Both are Free</strong>
+          <div class="option-pills">
+            <span class="option-pill rec">WhatsApp Business App</span>
+            <span class="option-pill rec">Google Business Profile</span>
+          </div>
+          <div class="cost-badge">Free</div>
+        </div>
+      </div>
+
+      <div class="domain-step">
+        <div class="domain-step-num">07</div>
+        <div>
+          <div class="domain-step-title">Update Content Before Going Live</div>
+          <div class="domain-step-desc">Before launching, open <em>index.html</em> in a text editor (Notepad++, VS Code) and replace these placeholders with your real details: phone number (+254 700 000 000), WhatsApp link, firm address, LSK admission number, and any team photos you want to add. Use Ctrl+F (Find) to locate them quickly.</div>
+        </div>
+        <div class="domain-step-action">
+          <strong>Placeholders to Replace</strong>
+          <div class="option-pills">
+            <span class="option-pill">+254 700 000 000</span>
+            <span class="option-pill">info@ondiekoginga.co.ke</span>
+            <span class="option-pill">Team bios</span>
+            <span class="option-pill">LSK number</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="domain-step">
+        <div class="domain-step-num">✓</div>
+        <div>
+          <div class="domain-step-title">Total Estimated Year 1 Cost</div>
+          <div class="domain-step-desc">Your complete virtual law firm website — including domain, hosting, SSL, and email — costs less than a single court filing fee in Year 1. Subsequent years are cheaper as domain registration is the only renewal cost alongside hosting.</div>
+        </div>
+        <div class="domain-step-action">
+          <table class="fee-table">
+            <tr><td>.co.ke Domain (1 yr)</td><td>KES 2,000</td></tr>
+            <tr><td>Shared Hosting (1 yr)</td><td>KES 5,000</td></tr>
+            <tr><td>SSL Certificate</td><td>Free</td></tr>
+            <tr><td>Professional Email</td><td>Free</td></tr>
+            <tr><td>WhatsApp Business</td><td>Free</td></tr>
+            <tr><td>Google Business Profile</td><td>Free</td></tr>
+            <tr><td style="font-weight:500;color:var(--ink)">Total Year 1</td><td style="color:var(--rust);font-weight:600">~ KES 7,000</td></tr>
+          </table>
+        </div>
+      </div>
+</div></div>
+
+
+<!-- ================================================================
+     LEGAL SITUATION CHECKER PAGE
+     ================================================================ -->
+<div id="page-checker" class="page">
+<div class="checker-page">
+  <div class="checker-hero">
+    <p class="section-label">AI-Powered · Kenya-Specific</p>
+    <h2>Describe your situation.<br>We'll identify the law.</h2>
+    <p>Type your legal problem in plain language — no legal training required. The checker identifies the relevant Kenyan law, explains your rights and options, and tells you how urgent your matter is.</p>
+  </div>
+
+  <div class="checker-input-area">
+    <h3>What is your legal situation?</h3>
+    <p>Write in plain English or Kiswahili. Be as specific as you can — the more detail, the more accurate the result.</p>
+    <textarea class="checker-textarea" id="checker-input" placeholder="e.g. My employer fired me by text message without any warning or hearing. I worked there for 3 years. What are my rights?"></textarea>
+    <p style="font-size:12px;color:var(--muted);margin-top:0.6rem;margin-bottom:0.75rem">Or try one of these common situations:</p>
+    <div class="checker-examples">
+      <span class="checker-example" onclick="fillChecker('My employer dismissed me without a hearing or notice')">Dismissed without hearing</span>
+      <span class="checker-example" onclick="fillChecker('Someone posted defamatory lies about me on Facebook')">Defamation on social media</span>
+      <span class="checker-example" onclick="fillChecker('My father died and my stepmother sold the family land without including us as children')">Estate land sold without consent</span>
+      <span class="checker-example" onclick="fillChecker('My landlord locked me out of my rented house without going to court')">Landlord locked me out</span>
+      <span class="checker-example" onclick="fillChecker('I want to divorce my spouse and need to know how custody of our children works')">Divorce and child custody</span>
+      <span class="checker-example" onclick="fillChecker('I want to buy land in Kenya but I am living in the UK')">Buy land from diaspora</span>
+      <span class="checker-example" onclick="fillChecker('My business partner is refusing to honour our signed contract')">Business contract dispute</span>
+      <span class="checker-example" onclick="fillChecker('I received threatening messages on WhatsApp from my ex')">WhatsApp harassment</span>
+    </div>
+    <button class="btn-check" onclick="runChecker()">Analyse My Situation →</button>
+  </div>
+
+  <div class="checker-result" id="checker-result"></div>
+
+  <div class="checker-popular">
+    <p class="section-label">Most Common Legal Questions in Kenya</p>
+    <h2 class="section-heading">People are asking about these situations.</h2>
+    <div class="popular-grid">
+      <div class="popular-card" onclick="fillAndRun('My employer has not paid me my salary for 3 months')"><div class="popular-q">My employer has not paid me for 3 months</div><div class="popular-area">Employment Law</div></div>
+      <div class="popular-card" onclick="fillAndRun('My spouse is refusing to pay school fees for our children after separation')"><div class="popular-q">Spouse refusing to pay school fees after separation</div><div class="popular-area">Family Law</div></div>
+      <div class="popular-card" onclick="fillAndRun('Someone obtained letters of administration for my father\'s estate fraudulently without telling me')"><div class="popular-q">Fraudulent grant of administration for parent's estate</div><div class="popular-area">Succession</div></div>
+      <div class="popular-card" onclick="fillAndRun('I want to apply for a work permit to come and work in Kenya')"><div class="popular-q">How to get a work permit in Kenya</div><div class="popular-area">Immigration</div></div>
+      <div class="popular-card" onclick="fillAndRun('I was arrested and the police are refusing to release me on bail')"><div class="popular-q">Police refusing to grant bail after arrest</div><div class="popular-area">Criminal Defence</div></div>
+      <div class="popular-card" onclick="fillAndRun('Someone is using my business name and logo without permission')"><div class="popular-q">Someone using my business name without permission</div><div class="popular-area">Corporate Law</div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ================================================================
+     FEE GUIDE PAGE (ARO-BASED)
+     ================================================================ -->
+<div id="page-fees" class="page">
+<div class="fees-page">
+  <div class="fees-intro">
+    <p class="section-label">Advocates Remuneration Order · 2022</p>
+    <h2>Legal Fee Guide</h2>
+    <p>All fees at Ondiek Oginga &amp; Company are set at or above the minimum scales prescribed by the Advocates (Remuneration) Order (Legal Notice 64 of 1962, as revised to 2022) — Kenya's legally binding minimum fee framework. No advocate may charge below these scales. Our indicative estimates are provided for transparency only; exact fees depend on complexity and are agreed before engagement.</p>
+  </div>
+
+  <div class="fee-calculator">
+    <div class="fee-calc-title">Property Transaction Fee Estimator</div>
+    <div class="fee-calc-sub">Based on ARO Schedule 1 — Conveyancing scale fees (cumulative on transaction value)</div>
+    <div class="calc-grid">
+      <div class="form-group">
+        <label class="form-label">Transaction Type</label>
+        <select class="form-select" id="calc-type" onchange="calcFee()">
+          <option value="">Select type...</option>
+          <option value="sale">Sale / Purchase of Land</option>
+          <option value="mortgage">Mortgage / Charge</option>
+          <option value="lease">Lease Agreement</option>
+          <option value="transfer">Transfer (Gift / Family)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Property Value (KES)</label>
+        <input type="number" class="form-input" id="calc-value" placeholder="e.g. 5000000" oninput="calcFee()">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Party</label>
+        <select class="form-select" id="calc-party" onchange="calcFee()">
+          <option value="purchaser">Purchaser / Borrower</option>
+          <option value="vendor">Vendor / Lender</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-result" id="calc-result">
+      <div class="calc-result-label">Indicative Advocate's Fee (ARO Scale)</div>
+      <div class="calc-result-amount" id="calc-amount">—</div>
+      <div class="calc-result-note" id="calc-note"></div>
+    </div>
+  </div>
+
+  <div class="fees-grid">
+
+    <div class="fee-card">
+      <div class="fee-card-header">
+        <h3>Conveyancing &amp; Land</h3>
+        <p>ARO Schedule 1 — Scale fees on transaction value</p>
+      </div>
+      <div class="fee-table-wrap">
+        <table class="fee-table-full">
+          <tr><th>Transaction Value</th><th>Lower Scale</th><th>Higher Scale</th></tr>
+          <tr><td>Up to KES 100,000</td><td>KES 20,000</td><td>KES 27,500</td></tr>
+          <tr><td>KES 100,001 – 200,000</td><td>KES 30,000</td><td>KES 40,000</td></tr>
+          <tr><td>KES 200,001 – 500,000</td><td>KES 40,000</td><td>KES 55,000</td></tr>
+          <tr><td>KES 500,001 – 1,000,000</td><td>KES 60,000</td><td>KES 80,000</td></tr>
+          <tr><td>KES 1,000,001 – 2,000,000</td><td>KES 90,000</td><td>KES 120,000</td></tr>
+          <tr><td>KES 2,000,001 – 5,000,000</td><td>KES 150,000</td><td>KES 200,000</td></tr>
+          <tr><td>KES 5,000,001 – 10,000,000</td><td>KES 250,000</td><td>KES 330,000</td></tr>
+          <tr><td>KES 10,000,001 – 20,000,000</td><td>KES 400,000</td><td>KES 530,000</td></tr>
+          <tr><td>Above KES 20,000,000</td><td colspan="2">Negotiated; above minimum scale</td></tr>
+        </table>
+        <p style="font-size:11.5px;color:var(--muted);margin-top:0.75rem">Plus disbursements: stamp duty, registration fees, search fees, travel. Purchaser's advocate prepares the transfer instrument.</p>
+      </div>
+    </div>
+
+    <div class="fee-card">
+      <div class="fee-card-header">
+        <h3>Succession &amp; Probate</h3>
+        <p>ARO Schedule 2 — Based on net estate value</p>
+      </div>
+      <div class="fee-table-wrap">
+        <table class="fee-table-full">
+          <tr><th>Service</th><th>Indicative Fee</th></tr>
+          <tr><td>Grant of Letters of Administration (uncontested)</td><td>KES 40,000 – 80,000</td></tr>
+          <tr><td>Probate of will (uncontested)</td><td>KES 40,000 – 80,000</td></tr>
+          <tr><td>Contested grant / revocation application</td><td>KES 80,000 – 200,000+</td></tr>
+          <tr><td>Confirmation of grant and distribution</td><td>KES 30,000 – 60,000</td></tr>
+          <tr><td>Re-sealing a foreign grant (uncontested)</td><td>KES 32,000 – 64,000</td></tr>
+          <tr><td>Drafting a will (straightforward)</td><td>KES 20,000 – 50,000</td></tr>
+          <tr><td>Estate value &gt; KES 1M: scale fee</td><td>1.5% – 3% of estate value</td></tr>
+        </table>
+        <p style="font-size:11.5px;color:var(--muted);margin-top:0.75rem">Plus court filing fees, stamp duty on vesting orders, and search fees. Contested matters billed on time + complexity.</p>
+      </div>
+    </div>
+
+    <div class="fee-card">
+      <div class="fee-card-header">
+        <h3>Corporate &amp; Commercial</h3>
+        <p>ARO Schedule 3 — Company formation &amp; commercial work</p>
+      </div>
+      <div class="fee-table-wrap">
+        <table class="fee-table-full">
+          <tr><th>Service</th><th>Indicative Fee</th></tr>
+          <tr><td>Company incorporation (share capital &lt; KES 1M)</td><td>KES 30,000 – 50,000</td></tr>
+          <tr><td>Company incorporation (share capital KES 1M–5M)</td><td>KES 50,000 – 80,000</td></tr>
+          <tr><td>Business name registration</td><td>KES 10,000 – 20,000</td></tr>
+          <tr><td>Shareholders' agreement (standard)</td><td>KES 50,000 – 120,000</td></tr>
+          <tr><td>Commercial contract (standard)</td><td>KES 25,000 – 80,000</td></tr>
+          <tr><td>Due diligence report</td><td>KES 50,000 – 150,000</td></tr>
+          <tr><td>Joint venture / MoU</td><td>KES 60,000 – 150,000</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="fee-card">
+      <div class="fee-card-header">
+        <h3>Contentious Matters</h3>
+        <p>ARO Schedule 6 &amp; 7 — Court proceedings (indicative)</p>
+      </div>
+      <div class="fee-table-wrap">
+        <table class="fee-table-full">
+          <tr><th>Matter</th><th>Indicative Instructions Fee</th></tr>
+          <tr><td>Employment / ELRC claim</td><td>KES 60,000 – 150,000</td></tr>
+          <tr><td>Family / divorce (uncontested)</td><td>KES 40,000 – 80,000</td></tr>
+          <tr><td>Family / divorce (contested)</td><td>KES 80,000 – 200,000+</td></tr>
+          <tr><td>Defamation suit (High Court)</td><td>KES 80,000 – 200,000</td></tr>
+          <tr><td>Criminal defence (Magistrates')</td><td>KES 50,000 – 150,000</td></tr>
+          <tr><td>Criminal defence (High Court)</td><td>KES 150,000 – 400,000</td></tr>
+          <tr><td>Constitutional petition</td><td>KES 250,000 minimum (ARO)</td></tr>
+          <tr><td>Human rights / judicial review</td><td>KES 80,000 – 250,000</td></tr>
+        </table>
+        <p style="font-size:11.5px;color:var(--muted);margin-top:0.75rem">Contentious fees exclude: court filing fees, witnesses, expert reports, travel, and hearing attendance fees charged per day.</p>
+      </div>
+    </div>
+
+    <div class="fee-card">
+      <div class="fee-card-header">
+        <h3>Immigration</h3>
+        <p>ARO Schedule + Government fees</p>
+      </div>
+      <div class="fee-table-wrap">
+        <table class="fee-table-full">
+          <tr><th>Service</th><th>Advocate's Fee</th></tr>
+          <tr><td>Work permit application (Class G/M)</td><td>KES 40,000 – 80,000</td></tr>
+          <tr><td>Work permit renewal</td><td>KES 30,000 – 60,000</td></tr>
+          <tr><td>Residence / special pass</td><td>KES 25,000 – 50,000</td></tr>
+          <tr><td>Citizenship / naturalization</td><td>KES 60,000 – 120,000</td></tr>
+          <tr><td>Appeal against immigration refusal</td><td>KES 60,000 – 150,000</td></tr>
+          <tr><td>Diaspora power of attorney</td><td>KES 15,000 – 30,000</td></tr>
+        </table>
+        <p style="font-size:11.5px;color:var(--muted);margin-top:0.75rem">Government fees (permit processing, DHS fees) are disbursements charged separately at cost.</p>
+      </div>
+    </div>
+
+    <div class="fee-card">
+      <div class="fee-card-header">
+        <h3>Consultations &amp; Advisory</h3>
+        <p>Firm schedule — not ARO-regulated</p>
+      </div>
+      <div class="fee-table-wrap">
+        <table class="fee-table-full">
+          <tr><th>Service</th><th>Fee</th></tr>
+          <tr><td>Initial consultation (30 min)</td><td>KES 2,000</td></tr>
+          <tr><td>Extended consultation (60 min)</td><td>KES 3,500</td></tr>
+          <tr><td>Diaspora / international (60 min)</td><td>USD 30</td></tr>
+          <tr><td>Urgent same-day consultation</td><td>KES 5,000</td></tr>
+          <tr><td>Written legal opinion</td><td>KES 20,000 – 60,000</td></tr>
+          <tr><td>Contract review (under 10 pages)</td><td>KES 15,000 – 30,000</td></tr>
+          <tr><td>Retainer arrangement (monthly)</td><td>From KES 20,000 / month</td></tr>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="aro-note" style="margin-top:2.5rem">
+    <strong>ARO Compliance Notice:</strong> All fees stated above are at or above the minimum scales prescribed by the Advocates (Remuneration) Order (Legal Notice 64 of 1962, as revised). Under paragraph 3 of the Order, no advocate may agree or accept remuneration below the prescribed scales. Under section 36 of the Advocates Act, undercutting constitutes professional misconduct attracting fines of up to KES 100,000 and suspension. Fee estimates on this page are indicative only — exact fees are confirmed in writing before any engagement commences.
+  </div>
+
+  <section class="cta-banner" style="margin-top:3rem;border-radius:8px">
+    <div>
+      <p class="section-label" style="color:rgba(247,243,237,0.6)">Get an Exact Quote</p>
+      <h2 class="cta-heading">Book a consultation to receive a precise fee estimate for your specific matter.</h2>
+    </div>
+    <button class="btn-cta" onclick="showPage('booking')">Book a Consultation →</button>
+  </section>
+</div>
+</div>
+
+<!-- ================================================================
+     LIVE CHAT WIDGET
+     ================================================================ -->
+<div class="chat-bubble" id="chat-bubble">
+  <div class="chat-box" id="chat-box">
+    <div class="chat-header">
+      <div class="chat-online"></div>
+      <div>
+        <div class="chat-header-title">Ondiek Oginga &amp; Co.</div>
+        <div class="chat-header-sub">Typically replies within a few hours</div>
+      </div>
+    </div>
+    <div class="chat-messages" id="chat-messages">
+      <div class="chat-msg bot">Hello! I'm the Ondiek Oginga &amp; Company assistant. How can I help you today?</div>
+    </div>
+    <div class="chat-options" id="chat-options">
+      <button class="chat-opt" onclick="chatOption('I need legal advice')">I need legal advice</button>
+      <button class="chat-opt" onclick="chatOption('Book a consultation')">Book a consultation</button>
+      <button class="chat-opt" onclick="chatOption('Fee information')">Fee information</button>
+      <button class="chat-opt" onclick="chatOption('Urgent matter')">Urgent matter</button>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" class="chat-input" id="chat-input" placeholder="Type a message..." onkeypress="if(event.key==='Enter')sendChat()">
+      <button class="chat-send" onclick="sendChat()">➤</button>
+    </div>
+  </div>
+  <button class="chat-toggle" onclick="toggleChat()" title="Chat with us">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+  </button>
+</div>
+
+
+<!-- WhatsApp Float -->
+<div class="wa-float" title="WhatsApp Us" onclick="alert('Connect this to: https://wa.me/254700000000')">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.534 5.852L.054 23.25a.75.75 0 0 0 .917.928l5.532-1.448A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.743 9.743 0 0 1-4.95-1.347l-.355-.21-3.677.963.98-3.585-.232-.369A9.712 9.712 0 0 1 2.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
+</div>
+
+<script>
+/* ===== NAVIGATION ===== */
+function showPage(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + page).classList.add('active');
+  if (page === 'practice') {
+    document.getElementById('practice-list-view').style.display = 'block';
+    document.getElementById('practice-detail-view').style.display = 'none';
+  }
+  if (page === 'blog') {
+    document.getElementById('blog-list-view').style.display = 'block';
+    document.getElementById('blog-post-view').style.display = 'none';
+  }
+  window.scrollTo(0, 0);
+}
+
+/* ===== PRACTICE AREA DATA ===== */
+const practiceData = {
+  family: {
+    label: 'Family & Children Law',
+    headline: 'Family Law &amp; <em>Children\'s Rights</em>',
+    intro: 'Family disputes are among the most personal and consequential legal matters a person faces. At Ondiek Oginga & Company, we handle every family law matter with both legal rigour and human sensitivity.',
+    body: `<p>Kenyan family law has undergone significant reform through the Children Act 2022, which replaced the Children Act 2001 and introduced a more robust framework for the protection of children's rights, custody determinations, and maintenance orders. Our advocates are well-versed in both the old and new statutory regimes and their transitional implications.</p>
+<p>Whether you are navigating a divorce under the Matrimonial Causes Act, seeking to vary a custody order, resisting committal proceedings for non-payment of maintenance, or pursuing adoption — we approach your matter strategically and with the outcome that serves your family's best interests.</p>
+<p>We also advise on the intersection of family law and succession — particularly where disputes over guardianship, parental responsibility, and estate interests overlap, as they increasingly do in complex family structures.</p>`,
+    services: ['Divorce and judicial separation proceedings','Child custody, access, and parental responsibility','Child maintenance applications and variation orders','Committal proceedings for maintenance default','Adoption and guardianship applications','Domestic violence protection orders','Matrimonial property disputes','School fees disputes as a component of maintenance','Inter-country child abduction matters'],
+    statutes: ['Children Act 2022','Matrimonial Causes Act (Cap. 152)','Marriage Act 2014','Matrimonial Property Act 2013','Constitution of Kenya 2010, Art. 45 & 53']
+  },
+  succession: {
+    label: 'Succession & Estates',
+    headline: 'Succession, Wills &amp; <em>Estates</em>',
+    intro: 'The administration of a deceased person\'s estate is often the moment when latent family tensions surface most acutely. We protect your interests — whether you are an executor, administrator, beneficiary, or purchaser with an equity to protect.',
+    body: `<p>Kenya's Law of Succession Act (Cap. 160) provides a comprehensive framework for testate and intestate succession. However, the procedural landscape — from grant applications in the High Court to revocation proceedings, confirmation of grants, and distribution — is fraught with opportunities for error, delay, and manipulation.</p>
+<p>We have handled matters involving fraudulently obtained grants, exclusion of rightful beneficiaries, contested revocation applications, and the complex interplay between succession law and land law where land has been transferred or subdivided prior to a grant being confirmed.</p>
+<p>We also advise independent purchasers who have acquired interests in estate property and whose equitable rights may be threatened by revocation proceedings — a growing area of practical concern in Kenyan courts.</p>`,
+    services: ['Application for grant of letters of administration','Probate of wills and contested probate proceedings','Revocation and variation of existing grants','Confirmation of grants and distribution','Consolidation of competing succession applications','Protection of purchasers\' equitable interests in estate property','Caveat lodging and citation proceedings','Cross-border and diaspora succession matters','Drafting of wills and living trusts'],
+    statutes: ['Law of Succession Act (Cap. 160)','Probate and Administration Rules','Land Registration Act 2012','Land Act 2012','Constitution of Kenya 2010, Art. 40']
+  },
+  corporate: {
+    label: 'Corporate & Commercial Law',
+    headline: 'Corporate &amp; <em>Commercial Law</em>',
+    intro: 'Behind every thriving Kenyan business is a sound legal foundation. We help entrepreneurs, SMEs, and foreign investors structure, protect, and grow their enterprises with clarity and confidence.',
+    body: `<p>The Companies Act 2015 overhauled corporate governance in Kenya, introducing a modern framework aligned with international best practice. For businesses operating today, compliance is not optional — and neither is getting your foundational documents right.</p>
+<p>We advise on entity selection, draft and review commercial contracts, prepare shareholders' agreements, and advise on shareholder exit mechanisms including compulsory transfers and drag-along rights. We also assist with procurement and tendering, including Powers of Attorney under the PPADA 2015 framework.</p>
+<p>For foreign investors, we navigate Kenya's investment framework including sector-specific licensing, BRN registration, and the legal requirements for establishing a foreign branch or subsidiary in Kenya.</p>`,
+    services: ['Company incorporation and business name registration','Memoranda and Articles of Association drafting','Shareholders\' and partnership agreements','Commercial contract drafting and review','Joint venture agreements and MoUs','Shareholder exit mechanisms and share transfers','Corporate governance advisory','Procurement and tendering legal support (PPADA 2015)','Due diligence for acquisitions and investments','Foreign investment structuring and licensing'],
+    statutes: ['Companies Act 2015','Partnerships Act 2012','Business Registration Service Act 2015','Public Procurement and Asset Disposal Act 2015','Investment Promotion Act (Cap. 518)']
+  },
+  immigration: {
+    label: 'Immigration Law',
+    headline: 'Immigration &amp; <em>Diaspora Services</em>',
+    intro: 'Kenya\'s immigration framework is both an opportunity and a maze. Whether you are coming to work, invest, study, or reunite with family — or advising a Kenyan abroad — we navigate the system with you.',
+    body: `<p>The Kenya Citizenship and Immigration Act 2011 and its associated regulations govern the full spectrum of immigration matters in Kenya. From Class G work permits for foreign nationals employed by Kenyan companies, to Class M permits for investors, to residency and naturalization — each category carries distinct requirements and timelines.</p>
+<p>We also handle a significant volume of diaspora-facing work: advising Kenyans abroad on succession matters involving Kenyan assets, assisting with power of attorney and document authentication, and advising on the legal implications of dual citizenship, renunciation, and restoration of citizenship.</p>`,
+    services: ['Work permit applications (Classes A–M)','Residency and permanent residency applications','Citizenship and naturalization applications','Dependent and student pass applications','Appeals against immigration decisions','Diaspora succession and power of attorney','Document authentication and apostille guidance','Refugee and asylum status advice','Corporate immigration for foreign employees'],
+    statutes: ['Kenya Citizenship and Immigration Act 2011','Refugees Act 2021','Kenya Citizenship and Immigration Regulations 2012','Constitution of Kenya 2010, Art. 14 & 15']
+  },
+  hr: {
+    label: 'Human Rights Law',
+    headline: 'Human Rights &amp; <em>Constitutional Litigation</em>',
+    intro: 'The Constitution of Kenya 2010 is among the most progressive in Africa. When its guarantees are violated — by the state or by private actors — Ondiek Oginga & Company is equipped to pursue redress through every available forum.',
+    body: `<p>Chapter Four of the Constitution enshrines an expansive Bill of Rights enforceable directly in the High Court. We handle constitutional petitions where fundamental rights — including the right to dignity, fair hearing, equality, and freedom from discrimination — have been infringed.</p>
+<p>Beyond constitutional litigation, we engage with statutory human rights mechanisms including the KNCHR and international treaty bodies. We advise clients on the African Charter on Human and Peoples' Rights, the ICCPR, and the ICESCR as they apply to Kenya's obligations.</p>`,
+    services: ['Constitutional petitions in the High Court','Public interest litigation and amicus briefs','Complaints before KNCHR','Judicial review of administrative decisions','Rights of accused persons and pre-trial detainees','Anti-discrimination and equality claims','Freedom of expression and media rights','Children\'s rights and protection','Socio-economic rights (health, education, housing)'],
+    statutes: ['Constitution of Kenya 2010, Chapter 4','Kenya National Human Rights Commission Act 2011','Fair Administrative Action Act 2015','African Charter on Human and Peoples\' Rights','International Covenant on Civil and Political Rights']
+  },
+  employment: {
+    label: 'Employment Law',
+    headline: 'Employment &amp; <em>Labour Relations</em>',
+    intro: 'Employment relationships are rarely equal in bargaining power. Whether you are an employee whose rights have been violated or an employer seeking compliance, we provide frank, practical counsel.',
+    body: `<p>The Employment Act 2007 and the Labour Relations Act 2007 form the backbone of Kenya's employment law framework. The Employment and Labour Relations Court (ELRC) is a specialised court with exclusive jurisdiction over employment disputes — and navigating it effectively requires practitioners who understand both the law and the court's culture.</p>
+<p>For employees, we handle wrongful and unfair dismissal claims, underpayment and terminal benefits disputes, constructive dismissal, and discrimination claims. For employers and HR teams, we draft employment contracts, prepare staff handbooks, advise on retrenchment procedures, and assist with statutory compliance.</p>`,
+    services: ['Wrongful and unfair dismissal claims at the ELRC','Terminal benefits and redundancy disputes','Constructive dismissal and hostile work environment','Employment contract drafting and review','Staff handbook and HR policy development','Retrenchment and redundancy procedures','Trade union and CBA advisory','NSSF, NHIF, and KRA PAYE compliance advice','Workplace discrimination and sexual harassment claims'],
+    statutes: ['Employment Act 2007','Labour Relations Act 2007','Labour Institutions Act 2007','Work Injury Benefits Act 2007','Occupational Safety and Health Act 2007']
+  },
+  conveyancing: {
+    label: 'Conveyancing & Land Law',
+    headline: 'Conveyancing &amp; <em>Land Transactions</em>',
+    intro: 'Land is at the heart of Kenya\'s most significant legal disputes — and most significant investments. We bring precision to every transaction and tenacity to every dispute.',
+    body: `<p>The 2012 land law reforms — the Land Act, Land Registration Act, and National Land Commission Act — transformed the legal framework for land ownership and transactions in Kenya. A decade on, the transitional issues between the old and new regimes continue to give rise to disputes and uncertainty.</p>
+<p>We handle the full conveyancing cycle: from due diligence searches at land registries, through drafting of sale agreements and transfer instruments, to registration. We advise on co-ownership structures, cautions and inhibitions, charges and debentures, and easements.</p>`,
+    services: ['Land sale agreement drafting and review','Transfer of land and registration','Due diligence and official searches','Caution and inhibition lodging','Charges, mortgages, and debenture registration','Tenancy-in-common and co-ownership structuring','Subdivision, amalgamation, and change of user','Lease and tenancy agreement drafting','Land dispute advisory and NLC engagement'],
+    statutes: ['Land Act 2012','Land Registration Act 2012','National Land Commission Act 2012','Land Control Act (Cap. 302)','Sectional Properties Act 2020']
+  },
+  cyber: {
+    label: 'Cyber Law & Digital Rights',
+    headline: 'Cyber Law &amp; <em>Digital Rights</em>',
+    intro: 'The digital space is not lawless. From online harassment to unauthorised data access to platform-hosted defamation, Kenyan law provides remedies — and we know how to use them.',
+    body: `<p>The Computer Misuse and Cybercrimes Act 2018 (CMCA) is Kenya's primary statute governing cybercrime and digital offences. It criminalises unauthorised access, cyber harassment, identity theft, cyber fraud, publication of false information, and a range of related conduct.</p>
+<p>On the civil side, the Data Protection Act 2019 established Kenya's data protection framework, creating obligations for data controllers and processors. We advise both individuals whose data rights have been violated and organisations seeking to achieve and maintain compliance.</p>`,
+    services: ['CMCA 2018 complaints and prosecution support','Cyber harassment and online stalking matters','Unauthorised computer access and data theft','Digital fraud and identity theft','Cease and desist letters for online conduct','Data Protection Act 2019 compliance advisory','Individual data rights enforcement','Digital evidence preservation and management','Social media defamation and takedown requests'],
+    statutes: ['Computer Misuse and Cybercrimes Act 2018','Data Protection Act 2019','Kenya Information and Communications Act (Cap. 411A)','Defamation Act (Cap. 36)','Constitution of Kenya 2010, Art. 31 (Privacy)']
+  },
+  criminal: {
+    label: 'Criminal Defence',
+    headline: 'Criminal <em>Defence</em>',
+    intro: 'An accused person\'s rights are not a concession — they are constitutional guarantees. At Ondiek Oginga & Company, we ensure those guarantees are enforced at every stage of criminal proceedings.',
+    body: `<p>Criminal proceedings in Kenya move through a distinct hierarchy — from the Magistrates' Court for most criminal offences, through the High Court for serious crimes and appeals, to the Court of Appeal and Supreme Court. We are equipped to represent clients at every level.</p>
+<p>The right to bail, the right to a fair hearing within a reasonable time, the right against self-incrimination, and the right to legal representation are enshrined in Article 50 of the Constitution. Our criminal defence work begins before the first plea — with bail applications, representation during police questioning, and early engagement with prosecutorial authorities.</p>`,
+    services: ['Bail and bond applications at all court levels','Representation at plea taking and trials','Criminal appeals (Magistrates\' Court to Court of Appeal)','Sentence mitigation and review applications','Application to set aside or vary conviction','Constitutional rights challenges in criminal proceedings','Pre-charge advisory and police station representation','Cybercrime and CMCA defence','Traffic offence and DUI defence'],
+    statutes: ['Constitution of Kenya 2010, Art. 49 & 50','Penal Code (Cap. 63)','Criminal Procedure Code (Cap. 75)','Evidence Act (Cap. 80)','Computer Misuse and Cybercrimes Act 2018']
+  },
+  defamation: {
+    label: 'Defamation & Reputation Law',
+    headline: 'Defamation &amp; <em>Reputation Defence</em>',
+    intro: 'Your reputation is an asset. When it is attacked — in print, online, or by word of mouth — the law provides clear remedies. We act swiftly and strategically to protect or restore what has been damaged.',
+    body: `<p>The Defamation Act (Cap. 36) provides the statutory framework for defamation in Kenya, operating alongside the common law torts of libel and slander. The rise of digital media has significantly expanded the terrain of defamation — statements made on social media, in WhatsApp groups, or in online publications are fully actionable.</p>
+<p>We advise on the full defamation cycle: from assessing whether a statement is defamatory (including the defences of justification, fair comment, and privilege), to drafting cease and desist letters demanding retraction and apology, through to filing suit and pursuing general and special damages. We also act for defendants asserting legitimate defences.</p>`,
+    services: ['Assessment of defamation claims (libel and slander)','Cease and desist letters and demand for retraction','Apology adequacy review and rejection of inadequate apologies','Defamation suits for damages in the High Court','Online and social media defamation','Injunctions to restrain continued publication','Defamation defence (justification, fair comment, privilege)','Reputation management strategy and advisory','Intersection with CMCA 2018 (publication of false information)'],
+    statutes: ['Defamation Act (Cap. 36)','Computer Misuse and Cybercrimes Act 2018, s.22–23','Kenya Information and Communications Act','Constitution of Kenya 2010, Art. 34 & 33','Common Law of Tort']
+  }
+};
+
+function showPractice(key) {
+  const d = practiceData[key];
+  if (!d) return;
+  document.getElementById('detail-label').textContent = d.label;
+  document.getElementById('detail-headline').innerHTML = d.headline;
+  document.getElementById('detail-intro').textContent = d.intro;
+  document.getElementById('detail-body').innerHTML = d.body;
+  document.getElementById('detail-services').innerHTML = d.services.map(s => `<li>${s}</li>`).join('');
+  document.getElementById('detail-statutes').innerHTML = d.statutes.map(s => `<li>${s}</li>`).join('');
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-practice').classList.add('active');
+  document.getElementById('practice-list-view').style.display = 'none';
+  document.getElementById('practice-detail-view').style.display = 'block';
+  window.scrollTo(0, 0);
+}
+
+function hidePracticeDetail() {
+  document.getElementById('practice-list-view').style.display = 'block';
+  document.getElementById('practice-detail-view').style.display = 'none';
+  window.scrollTo(0, 0);
+}
+
+/* ===== BLOG DATA ===== */
+const postData = {
+  'children-act': {
+    cat: 'Family Law', date: 'July 2025', read: '8 min read',
+    title: 'What the Children Act 2022 Changes for Custody and Maintenance in Kenya',
+    intro: 'The Children Act 2022 is the most significant reform to Kenyan family law in over two decades. If you are a parent navigating custody, maintenance, or adoption — here is what you need to know.',
+    content: `<h3>Background: Why the 2001 Act Was Replaced</h3>
+<p>The Children Act 2001 governed children's matters in Kenya for over twenty years. While it was progressive for its time, it failed to fully align with the Constitution of Kenya 2010, which gave children a direct, enforceable set of rights under Article 53. The Children Act 2022 was enacted to close that gap.</p>
+<h3>Key Changes in Custody Determinations</h3>
+<p>The 2022 Act shifts the custody framework decisively towards the best interests of the child as the primary and overriding consideration — not the rights of either parent. Courts are now required to consider a broader range of factors including:</p>
+<ul><li>The child's own wishes, depending on age and maturity</li><li>The quality of the existing relationship between the child and each parent</li><li>Each parent's capacity to provide for the child's physical, emotional, and psychological needs</li><li>Any history of domestic violence or neglect</li></ul>
+<h3>Maintenance and School Fees</h3>
+<p>The 2022 Act clarifies that maintenance orders must reflect the reasonable needs of the child, not merely a token contribution. School fees have historically been a contested area — courts have begun to treat a parent's unilateral choice of a high-fee school with more scrutiny, particularly where the other parent was not consulted.</p>
+<h3>What This Means for Existing Orders</h3>
+<p>Existing custody and maintenance orders made under the 2001 Act remain valid. However, either parent can now apply to vary those orders, and courts will apply the 2022 Act's framework to any variation application — meaning prior orders are not insulated from review.</p>
+<h3>Conclusion</h3>
+<p>The Children Act 2022 gives Kenyan courts stronger tools to protect children's interests. If you have an existing order that no longer reflects your circumstances, or if you need advice on a new matter, book a consultation with our family law team.</p>`
+  },
+  'cmca': {
+    cat: 'Cyber Law', date: 'June 2025', read: '6 min read',
+    title: 'The CMCA 2018 and You: What Counts as Cyber Harassment Under Kenyan Law',
+    intro: 'The Computer Misuse and Cybercrimes Act 2018 introduced criminal liability for online conduct that harms others. But its provisions are widely misunderstood — both by victims who do not know they have a remedy, and by respondents who do not realise they have committed an offence.',
+    content: `<h3>Section 27: Cyber Harassment Defined</h3>
+<p>Section 27 of the CMCA 2018 criminalises the use of a computer system to send, post, or share content that is grossly offensive, indecent, obscene, or menacing in character. This includes WhatsApp messages, social media posts, emails, and even voice notes.</p>
+<h3>What Must Be Proved</h3>
+<p>For a successful prosecution under Section 27, the state must prove that the accused:</p>
+<ul><li>Used a computer system or network</li><li>To send, post, or share content</li><li>That is grossly offensive, indecent, obscene, or of a menacing character</li><li>With the intent to coerce, intimidate, harass, or cause distress to the victim</li></ul>
+<h3>Civil vs Criminal Remedies</h3>
+<p>Victims of cyber harassment have both criminal and civil options. Reporting to the police triggers a criminal investigation and potential prosecution. Separately, a victim can file a civil suit for harassment, seeking damages and an injunction preventing further conduct. In defamation cases, both the CMCA and the Defamation Act may apply simultaneously.</p>
+<h3>Preserving Digital Evidence</h3>
+<p>Evidence in cyber harassment matters is highly volatile — screenshots can be altered, accounts can be deleted. If you are a victim, preserve all evidence immediately: screenshot every post or message, note timestamps and URLs, and do not engage further with the harasser before consulting an advocate.</p>
+<h3>Our Advice</h3>
+<p>If you are being harassed online, do not wait for the conduct to escalate. Early legal intervention — a well-drafted cease and desist letter, a police report, or an application to court — is almost always more effective than delayed action after significant harm has been done.</p>`
+  },
+  'succession-fraud': {
+    cat: 'Succession & Estates', date: 'May 2025', read: '7 min read',
+    title: 'Succession Fraud in Kenya: How Grants Are Obtained Fraudulently — and How to Fight Back',
+    intro: 'Fraudulent succession grants are more common in Kenya than most families realise. They are obtained through misrepresentation, exclusion of interested parties, and deliberate delay — and they cause lasting harm to legitimate beneficiaries.',
+    content: `<h3>How Fraudulent Grants Happen</h3>
+<p>Under the Law of Succession Act (Cap. 160), an application for a grant of letters of administration requires the applicant to disclose all dependants and interested parties. Fraud typically occurs when an applicant deliberately omits legitimate beneficiaries — a surviving spouse, other children, or creditors — from the application. Without notification, those parties have no opportunity to object.</p>
+<h3>Warning Signs</h3>
+<p>Common indicators of a fraudulent succession process include:</p>
+<ul><li>You were not notified of the application despite being a close relative</li><li>The estate was administered and distributed without your knowledge</li><li>Land has been transferred out of the estate before distribution was confirmed</li><li>The grant lists fewer heirs than actually exist</li></ul>
+<h3>The Remedy: Revocation of Grant</h3>
+<p>Under Section 76 of the Law of Succession Act, any interested person may apply to the court to revoke or annul a grant of representation. The grounds for revocation include fraud, misrepresentation, and the grant having been improperly obtained. Time limits apply — act promptly.</p>
+<h3>Purchasers: A Special Situation</h3>
+<p>If you purchased land from an estate before revocation proceedings were filed, your position is more complex. Kenyan courts have recognised that a bona fide purchaser for value without notice may have an independent equitable interest that is not extinguished simply because the grant is revoked. This is a legally nuanced area that requires specialist advice.</p>
+<h3>Act Early</h3>
+<p>The longer a fraudulent grant stands, the more complex the remedy becomes — particularly where third parties have acquired interests in estate property. If you suspect fraud in the administration of an estate you have an interest in, consult us immediately.</p>`
+  },
+  'employment-dismissal': {
+    cat: 'Employment Law', date: 'April 2025', read: '7 min read',
+    title: 'Unfair Dismissal in Kenya: What the Employment Act 2007 Actually Requires',
+    intro: 'Thousands of Kenyan employees are dismissed every year without a fair hearing or a valid reason. Many do not know they have a legal remedy. The Employment Act 2007 sets a clear, high bar for lawful termination — and the ELRC enforces it.',
+    content: `<h3>The Two-Limb Test for Lawful Termination</h3>
+<p>Under Section 45 of the Employment Act 2007, a dismissal is unfair unless the employer can demonstrate both:</p>
+<ul><li>A valid reason for the termination — related to the employee's conduct, capacity, or the operational requirements of the business</li><li>A fair procedure — which includes notice, an opportunity for the employee to respond, and in most cases a hearing</li></ul>
+<p>Failure on either limb renders the dismissal unfair, even if one limb is satisfied.</p>
+<h3>What Counts as a Fair Hearing</h3>
+<p>ELRC jurisprudence has been consistent: a fair hearing requires that the employee be told the specific allegations against them, given adequate time to prepare a response, and allowed to respond — ideally in person and with the right to have a colleague or union representative present. A letter of dismissal without any prior process almost never satisfies this requirement.</p>
+<h3>Summary Dismissal: The High Bar</h3>
+<p>Section 44 of the Employment Act permits summary dismissal (without notice) only in limited circumstances — gross misconduct, fraud, wilful disobedience of lawful orders, and similar serious conduct. Employers frequently invoke "gross misconduct" for conduct that does not meet this threshold, exposing themselves to ELRC liability.</p>
+<h3>Remedies Available at the ELRC</h3>
+<p>If the ELRC finds a dismissal unfair, it can award:</p>
+<ul><li>One month's salary for each year of service (capped at 12 months)</li><li>Terminal dues: outstanding salary, leave pay, notice pay</li><li>Reinstatement, in rare cases where the relationship remains viable</li></ul>
+<h3>Time Limits</h3>
+<p>Claims at the ELRC must be filed within three years of the date of dismissal. While that may seem generous, evidence deteriorates quickly — gather your employment contract, payslips, dismissal letter, and any correspondence immediately.</p>`
+  }
+};
+
+function showPost(key) {
+  const p = postData[key];
+  if (!p) return;
+  document.getElementById('post-content').innerHTML = `
+    <span class="blog-cat">${p.cat}</span>
+    <div class="post-meta" style="margin-top:0.5rem">${p.date} · ${p.read}</div>
+    <h1 class="post-headline">${p.title}</h1>
+    <p class="post-intro">${p.intro}</p>
+    <div class="post-body">${p.content}</div>
+    <div class="post-disclaimer">
+      <strong>Disclaimer:</strong> This article provides general legal information about Kenyan law and is not legal advice. The law may have changed since publication. For advice specific to your situation, please book a consultation with an advocate at Ondiek Oginga &amp; Company.
+    </div>`;
+  document.querySelectorAll('.page').forEach(pg => pg.classList.remove('active'));
+  document.getElementById('page-blog').classList.add('active');
+  document.getElementById('blog-list-view').style.display = 'none';
+  document.getElementById('blog-post-view').style.display = 'block';
+  window.scrollTo(0, 0);
+}
+
+function hideBlogPost() {
+  document.getElementById('blog-list-view').style.display = 'block';
+  document.getElementById('blog-post-view').style.display = 'none';
+  window.scrollTo(0, 0);
+}
+
+/* ===== BOOKING FORM ===== */
+function submitBooking() {
+  const fname = document.getElementById('f-fname').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  const phone = document.getElementById('f-phone').value.trim();
+  const area  = document.getElementById('f-area').value;
+  const desc  = document.getElementById('f-desc').value.trim();
+  if (!fname || !email || !phone || !area || !desc) {
+    alert('Please fill in all required fields (marked *) before submitting.');
+    return;
+  }
+  document.getElementById('booking-form').style.display = 'none';
+  document.getElementById('success-msg').style.display = 'block';
+}
+
+/* ===== MOBILE NAV ===== */
+function toggleMobileNav() {
+  const links = document.querySelector('.nav-links');
+  links.classList.toggle('nav-mobile-open');
+}
+
+/* ===== LANGUAGE TOGGLE ===== */
+const translations = {
+  en: {
+    heroHeadline: 'Rooted in Kenyan law.<br>Reaching <em>beyond borders.</em>',
+    heroSub: 'Ondiek Oginga &amp; Company, Advocates is a virtual law firm delivering rigorous, accessible legal services to individuals, families, and businesses across Kenya and the diaspora.',
+    bookBtn: 'Book a Consultation',
+    checkerTitle: 'Describe your situation.<br>We\'ll identify the law.',
+    checkerSub: 'Type your legal problem in plain language — no legal training required. The checker identifies the relevant Kenyan law, explains your rights and options, and tells you how urgent your matter is.',
+    langLabel: 'SW'
+  },
+  sw: {
+    heroHeadline: 'Mizizi katika sheria ya Kenya.<br>Kufikia <em>zaidi ya mipaka.</em>',
+    heroSub: 'Ondiek Oginga &amp; Company, Advocates ni kampuni ya kisheria ya mtandaoni inayotoa huduma za kisheria zinazoweza kufikiwa na watu binafsi, familia, na biashara kote Kenya na diaspora.',
+    bookBtn: 'Panga Ushauri',
+    checkerTitle: 'Eleza hali yako.<br>Tutabainisha sheria.',
+    checkerSub: 'Andika tatizo lako la kisheria kwa lugha ya kawaida — hakuna mafunzo ya kisheria yanayohitajika. Mfumo unatambua sheria husika ya Kenya na kuelezea haki na chaguzi zako.',
+    langLabel: 'EN'
+  }
+};
+let currentLang = 'en';
+
+function toggleLang() {
+  currentLang = currentLang === 'en' ? 'sw' : 'en';
+  const t = translations[currentLang];
+  document.getElementById('lang-label').textContent = t.langLabel;
+  const hh = document.querySelector('.hero-headline');
+  if (hh) hh.innerHTML = t.heroHeadline;
+  const hs = document.querySelector('.hero-sub');
+  if (hs) hs.innerHTML = t.heroSub;
+  const hb = document.querySelector('.hero-actions .btn-primary');
+  if (hb) hb.textContent = t.bookBtn;
+  const ct = document.querySelector('.checker-hero h2');
+  if (ct) ct.innerHTML = t.checkerTitle;
+  const cs = document.querySelector('.checker-hero p');
+  if (cs) cs.textContent = t.checkerSub;
+}
+
+/* ===== LEGAL SITUATION CHECKER ENGINE ===== */
+const checkerKB = [
+  {
+    keywords: ['dismiss','fired','sacked','terminated','redundan','retrench','resign','constructive','unfair dismissal','notice pay','terminal','elrc','employment','employer','employee','salary','wages','not paid','unpaid','contract of service','work','job'],
+    area: 'Employment Law',
+    urgency: 'medium',
+    title: 'Employment Rights & Dismissal',
+    summary: 'Your situation engages the Employment Act 2007 and the jurisdiction of the Employment and Labour Relations Court (ELRC). In Kenya, a lawful dismissal requires both a valid reason AND a fair procedure — failure on either ground renders the termination unfair.',
+    rights: ['Right to written notice of dismissal reasons','Right to a fair hearing before termination','Right to terminal dues: unpaid salary, notice pay, leave','Right to file an ELRC claim within 3 years','Right to compensation of up to 12 months\' gross salary for unfair dismissal'],
+    options: ['Write to employer demanding terminal dues within 14 days','File a claim at the ELRC (nearest county)','Attempt ELRC mediation (faster, often preferred)','Engage an advocate to assess whether dismissal was procedurally fair'],
+    statutes: ['Employment Act 2007, s.41–45','Labour Relations Act 2007','Employment and Labour Relations Court Act 2011','Constitution of Kenya 2010, Art. 41']
+  },
+  {
+    keywords: ['defam','slander','libel','lies','false','posted','facebook','twitter','whatsapp group','instagram','tiktok','newspaper','reputation','published','said about me','online','social media'],
+    area: 'Defamation & Cyber Law',
+    urgency: 'high',
+    title: 'Defamation / Online Reputation Damage',
+    summary: 'A defamatory statement is one that lowers your reputation in the estimation of right-thinking members of society. Under the Defamation Act (Cap. 36) and the Computer Misuse and Cybercrimes Act 2018, both traditional and online defamation are actionable in Kenya. Speed matters — digital content spreads fast.',
+    rights: ['Right to demand retraction and apology','Right to sue for general and special damages in the High Court','Right to apply for an injunction to stop further publication','Right to report to DCI under CMCA 2018 s.22–23 (publication of false information)'],
+    options: ['Send a cease and desist letter demanding immediate retraction','Report to DCI Cybercrime Unit if criminal elements present','Apply for an urgent injunction to take down the content','Assess adequacy of any apology offered (inadequate apology does not mitigate damages)','File a defamation suit in the High Court'],
+    statutes: ['Defamation Act (Cap. 36)','Computer Misuse and Cybercrimes Act 2018, s.22–23','Kenya Information and Communications Act (Cap. 411A)','Constitution of Kenya 2010, Art. 33–34']
+  },
+  {
+    keywords: ['custody','divorce','separation','children','maintenance','school fees','matrimonial','spouse','husband','wife','marriage','adopt','guardian','access','parental','child support','alimony'],
+    area: 'Family Law',
+    urgency: 'medium',
+    title: 'Family Law & Children\'s Rights',
+    summary: 'Family matters in Kenya are governed by the Children Act 2022 (for children\'s issues) and the Matrimonial Causes Act (for divorce and separation). The best interests of the child is the paramount consideration in all custody and maintenance determinations.',
+    rights: ['Right to apply for divorce in the High Court or Magistrates\' Court (Family Division)','Right to custody or defined access to your children','Right to child maintenance including school fees','Right to matrimonial property division (50/50 presumption applies)','Children\'s right to know and be cared for by both parents (Children Act 2022 s.5)'],
+    options: ['Apply for interim custody / access orders pending full hearing','File for child maintenance in the Family Court','Seek a protection order if domestic violence is involved','Negotiate a consent order on custody and property','File a divorce petition on grounds available under the Matrimonial Causes Act'],
+    statutes: ['Children Act 2022','Matrimonial Causes Act (Cap. 152)','Marriage Act 2014','Matrimonial Property Act 2013','Constitution of Kenya 2010, Art. 45 & 53']
+  },
+  {
+    keywords: ['estate','succession','died','deceased','will','administer','grant','letters of administration','probate','inherit','beneficiar','heir','fraud','fraudulent grant','land sold','stepmother','stepfather','without us','father died','mother died','distribute','executor','trustee'],
+    area: 'Succession & Estates',
+    urgency: 'high',
+    title: 'Succession, Estates & Inheritance',
+    summary: 'Succession matters in Kenya are governed by the Law of Succession Act (Cap. 160). If a grant has been obtained without notifying you as a beneficiary, or if estate land has been sold without authority, you may have grounds to apply for revocation of the grant and recovery of the property.',
+    rights: ['Right to be notified of succession applications as a beneficiary or dependant','Right to apply for revocation of a fraudulently obtained grant (s.76 Law of Succession Act)','Right to your share of the estate under intestacy rules','Right to challenge a will you believe is invalid','Right as a purchaser to an equitable interest even if the grant is revoked'],
+    options: ['Lodge a caveat in the High Court to freeze the estate pending dispute','Apply to revoke a fraudulent or irregular grant','File an objection to the application if grant proceedings are ongoing','Seek a court order vesting your share of the estate in you','Consult an advocate immediately — limitation periods and third-party purchasers complicate delay'],
+    statutes: ['Law of Succession Act (Cap. 160), s.76','Probate and Administration Rules','Land Registration Act 2012','Land Act 2012','Constitution of Kenya 2010, Art. 40']
+  },
+  {
+    keywords: ['land','title deed','plot','property','buy','purchase','sell','transfer','convey','caution','charge','mortgage','tenant','landlord','lease','evict','trespass','boundary','survey','kra','stamp duty','search','registry','nca','nema'],
+    area: 'Conveyancing & Land Law',
+    urgency: 'medium',
+    title: 'Land, Property & Conveyancing',
+    summary: 'Land transactions in Kenya are governed by the Land Act 2012, the Land Registration Act 2012, and the Land Control Act (Cap. 302). Due diligence before any land transaction is not optional — it is essential to verify title, encumbrances, cautions, and land control consent requirements.',
+    rights: ['Right to a clean title free from undisclosed encumbrances','Right to land control board consent for agricultural land transfers','Right to official searches at the land registry before purchase','Right to register a caution to protect your interest pending a dispute','Purchasers in good faith for value without notice have recognised equitable interests'],
+    options: ['Conduct official searches at the Land Registry before paying any deposit','Verify the title is not subject to caution, inhibition, or charge','Obtain land control board consent if agricultural land (Cap. 302)','Register a caution to protect your interest while dispute is pending','Engage an advocate to conduct due diligence and handle transfer documents'],
+    statutes: ['Land Act 2012','Land Registration Act 2012','Land Control Act (Cap. 302)','National Land Commission Act 2012','Sectional Properties Act 2020']
+  },
+  {
+    keywords: ['permit','visa','passport','immigration','work permit','residency','citizen','nationality','foreign','diaspora','abroad','uk','usa','canada','australia','nssf','alien','refugee','asylum','deportat'],
+    area: 'Immigration Law',
+    urgency: 'medium',
+    title: 'Immigration & Citizenship',
+    summary: 'Kenya\'s immigration framework is governed by the Kenya Citizenship and Immigration Act 2011. Work permits, residency applications, and citizenship matters each have specific procedures and timelines. Diaspora Kenyans with land or estate matters in Kenya can be assisted remotely by Kenyan advocates via power of attorney.',
+    rights: ['Right to apply for appropriate work permit class (A–M)','Right to appeal against immigration refusal','Kenyan citizens have right to dual citizenship (2010 Constitution, Art. 16)','Diaspora Kenyans retain land and succession rights in Kenya'],
+    options: ['Identify the correct work permit class for your employment category','Engage an advocate to prepare permit application and supporting documents','Apply for a special pass while permit is being processed','Grant a Power of Attorney to a Kenyan advocate to manage local matters on your behalf','Appeal any refusal within 30 days to the Immigration Appeals Board'],
+    statutes: ['Kenya Citizenship and Immigration Act 2011','Refugees Act 2021','Kenya Citizenship and Immigration Regulations 2012','Constitution of Kenya 2010, Art. 14–16']
+  },
+  {
+    keywords: ['arrest','bail','police','charged','crime','criminal','theft','assault','fraud','murder','robbery','bond','remand','prison','accused','dpp','prosecution','court','magistrate','sentence','convict','appeal','rights when arrested'],
+    area: 'Criminal Defence',
+    urgency: 'high',
+    title: 'Criminal Proceedings & Accused\'s Rights',
+    summary: 'An accused person in Kenya has constitutionally protected rights from the moment of arrest. Article 49 of the Constitution guarantees the right to be informed of the reason for arrest, the right to bail or bond, and the right to remain silent. Article 50 guarantees the right to a fair trial and to legal representation.',
+    rights: ['Right to be informed of arrest reason immediately (Art. 49(1)(a))','Right to remain silent (Art. 49(1)(d))','Right to communicate with an advocate (Art. 49(1)(c))','Right to bail or bond unless compelling reasons exist to deny (Art. 49(1)(h))','Right to a fair and public trial without undue delay (Art. 50)','Right to legal representation at state expense if you cannot afford one (Art. 50(2)(h))'],
+    options: ['Do not make any statement to police without an advocate present','Apply for bail or bond immediately at first court appearance','Challenge the grounds for denial of bail in the High Court if denied','Ensure you receive copies of all charge sheets and witness statements','File an appeal against conviction or sentence within 30 days'],
+    statutes: ['Constitution of Kenya 2010, Art. 49 & 50','Criminal Procedure Code (Cap. 75)','Penal Code (Cap. 63)','Evidence Act (Cap. 80)','Bail and Bond Policy Guidelines 2015']
+  },
+  {
+    keywords: ['hack','cyber','data','privacy','password','phishing','scam','defraud','online fraud','mpesa','m-pesa','mobile money','identity theft','harassment online','threatening messages','stalking','fake account','impersonat','cmca','computer misuse'],
+    area: 'Cyber Law & Digital Rights',
+    urgency: 'high',
+    title: 'Cyber Crime & Digital Rights',
+    summary: 'The Computer Misuse and Cybercrimes Act 2018 (CMCA) and the Data Protection Act 2019 are Kenya\'s primary statutes for digital offences and data rights. Offences under the CMCA include cyber harassment, unauthorised access, online fraud, and publication of false information — all carry criminal penalties.',
+    rights: ['Right to data privacy and protection (Constitution, Art. 31)','Right to access, correct and delete your personal data (Data Protection Act 2019)','Right to report cyber offences to DCI Cybercrime Unit','Right to seek civil damages for data breaches or cyber harassment','Right to have unlawfully obtained data about you deleted'],
+    options: ['Preserve all digital evidence immediately (screenshots, URLs, timestamps)','Report to DCI Cybercrime Unit (cybercrime@dci.go.ke)','File a complaint with the Office of the Data Protection Commissioner','Seek an injunction to compel takedown of harmful content','Engage an advocate to pursue civil and/or criminal remedies simultaneously'],
+    statutes: ['Computer Misuse and Cybercrimes Act 2018','Data Protection Act 2019','Kenya Information and Communications Act (Cap. 411A)','Constitution of Kenya 2010, Art. 31 (Privacy)']
+  },
+  {
+    keywords: ['human rights','constitutional','petition','rights violated','police brutality','torture','discrimination','equality','freedom','arbitrary','detention','due process','fair hearing','public officer','government','county','state','knchr'],
+    area: 'Human Rights & Constitutional Law',
+    urgency: 'high',
+    title: 'Constitutional Rights & Human Rights',
+    summary: 'Chapter Four of the Constitution of Kenya 2010 enshrines a comprehensive Bill of Rights directly enforceable in the High Court. When a state actor or public body violates your fundamental rights, you can file a constitutional petition in the High Court seeking remedies including declarations, orders, and compensation.',
+    rights: ['Right to equality and non-discrimination (Art. 27)','Right to dignity (Art. 28)','Right to fair administrative action (Art. 47 + Fair Administrative Action Act 2015)','Right to access justice (Art. 48)','Right to file a constitutional petition without paying filing fees if you cannot afford them (Art. 22(3))'],
+    options: ['File a constitutional petition in the High Court for enforcement of fundamental rights','File a complaint with KNCHR if the violator is a public body','Apply for judicial review to quash an unlawful administrative decision','Seek an urgent conservatory order to halt ongoing rights violations','Consult the Kenya Human Rights Commission or civil society organisations'],
+    statutes: ['Constitution of Kenya 2010, Chapter 4','Kenya National Human Rights Commission Act 2011','Fair Administrative Action Act 2015','African Charter on Human and Peoples\' Rights (ratified by Kenya)']
+  },
+  {
+    keywords: ['company','business','partner','shareholder','director','contract','agreement','debt','owe','invoice','supplier','customer','breach','sue','damages','negligence','consumer','sme','incorporate','register'],
+    area: 'Corporate & Commercial Law',
+    urgency: 'medium',
+    title: 'Commercial & Business Dispute',
+    summary: 'Commercial disputes in Kenya are governed primarily by contract law principles and the Companies Act 2015 for company-related matters. A valid written contract gives you the strongest foundation for a claim — but even oral contracts and implied agreements are enforceable under Kenyan law.',
+    rights: ['Right to enforce a valid contract through the courts','Right to claim damages for breach including consequential losses','Right to apply for an injunction to prevent further breach','Shareholders\' rights under the Companies Act 2015 (s.135–163)','Right to wind up a company if a debt exceeds KES 100,000 and is undisputed'],
+    options: ['Send a formal letter of demand before commencing suit','Consider mediation through the Nairobi Centre for International Arbitration','File a commercial suit in the High Court (Commercial Division) for high-value disputes','File in the Magistrates\' Court for debts below KES 20M','Review and enforce your contract — ensure dispute resolution clause is used correctly'],
+    statutes: ['Contract law (common law)','Companies Act 2015','Civil Procedure Act (Cap. 21)','Arbitration Act 1995','Consumer Protection Act 2012']
+  }
+];
+
+function detectIssue(text) {
+  const lower = text.toLowerCase();
+  let best = null, bestScore = 0;
+  checkerKB.forEach(item => {
+    let score = 0;
+    item.keywords.forEach(kw => { if (lower.includes(kw)) score++; });
+    if (score > bestScore) { bestScore = score; best = item; }
+  });
+  return bestScore > 0 ? best : null;
+}
+
+function fillChecker(text) {
+  document.getElementById('checker-input').value = text;
+  showPage('checker');
+  window.scrollTo(0, 300);
+}
+
+function fillAndRun(text) {
+  document.getElementById('checker-input').value = text;
+  showPage('checker');
+  setTimeout(runChecker, 100);
+}
+
+function runChecker() {
+  const input = document.getElementById('checker-input').value.trim();
+  if (!input || input.length < 10) { alert('Please describe your situation in at least a few words.'); return; }
+  const result = detectIssue(input);
+  const el = document.getElementById('checker-result');
+  if (!result) {
+    el.innerHTML = `<div style="padding:1.5rem;text-align:center"><p style="font-family:var(--serif);font-size:1.2rem;margin-bottom:1rem">We need more information to identify the legal area.</p><p style="font-size:13.5px;color:var(--muted);margin-bottom:1.5rem">Our automated checker couldn't confidently identify the legal issue from your description. Please <strong>book a consultation</strong> — our advocates will assess your matter personally within 24 hours.</p><button class="btn-primary" onclick="showPage('booking')">Book a Consultation →</button></div>`;
+    el.classList.add('show'); return;
+  }
+  const urgencyClass = result.urgency === 'high' ? 'urgency-high' : result.urgency === 'medium' ? 'urgency-medium' : 'urgency-low';
+  const urgencyText = result.urgency === 'high' ? '⚠ Urgent — Act Quickly' : result.urgency === 'medium' ? '◎ Moderate Urgency' : '◇ Not Immediately Urgent';
+  el.innerHTML = `
+    <div class="result-header">
+      <div>
+        <span class="result-area-badge">${result.area}</span>
+        <h3 class="result-headline" style="margin-top:0.75rem">${result.title}</h3>
+      </div>
+      <span class="urgency-badge ${urgencyClass}">${urgencyText}</span>
+    </div>
+    <p class="result-summary">${result.summary}</p>
+    <div class="result-sections">
+      <div class="result-section">
+        <div class="result-section-title">Your Rights</div>
+        <ul class="result-list">${result.rights.map(r=>`<li>${r}</li>`).join('')}</ul>
+      </div>
+      <div class="result-section">
+        <div class="result-section-title">Your Options</div>
+        <ul class="result-list">${result.options.map(o=>`<li>${o}</li>`).join('')}</ul>
+      </div>
+    </div>
+    <div class="result-section-title" style="margin-bottom:0.6rem">Relevant Kenyan Law</div>
+    <div class="result-statutes">${result.statutes.map(s=>`<span class="statute-chip">${s}</span>`).join('')}</div>
+    <div class="result-cta">
+      <div><strong>This is a matter we handle.</strong><p>Book a consultation with our ${result.area} team. We respond within 24 hours and your first contact is fully confidential.</p></div>
+      <button class="btn-result-book" onclick="showPage('booking')">Book Now →</button>
+    </div>`;
+  el.classList.add('show');
+  el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/* ===== FEE CALCULATOR (ARO Schedule 1) ===== */
+function calcFee() {
+  const type = document.getElementById('calc-type').value;
+  const value = parseFloat(document.getElementById('calc-value').value);
+  const party = document.getElementById('calc-party').value;
+  const el = document.getElementById('calc-result');
+  if (!type || !value || value < 1) { el.classList.remove('show'); return; }
+
+  // ARO Schedule 1 cumulative scale (lower scale as minimum)
+  let fee = 0;
+  const v = value;
+  if (v <= 100000) fee = 20000;
+  else if (v <= 200000) fee = 30000;
+  else if (v <= 500000) fee = 40000;
+  else if (v <= 1000000) fee = 60000;
+  else if (v <= 2000000) fee = 90000;
+  else if (v <= 5000000) fee = 150000;
+  else if (v <= 10000000) fee = 250000;
+  else if (v <= 20000000) fee = 400000;
+  else fee = Math.round(400000 + (v - 20000000) * 0.015);
+
+  // Mortgage = 1.25x scale; lease = 0.75x; transfer = 0.85x
+  if (type === 'mortgage') fee = Math.round(fee * 1.25);
+  else if (type === 'lease') fee = Math.round(fee * 0.75);
+  else if (type === 'transfer') fee = Math.round(fee * 0.85);
+
+  // Vendor's advocate gets ~60% of purchaser's advocate fee (ARO convention)
+  if (party === 'vendor') fee = Math.round(fee * 0.6);
+
+  const fmt = (n) => 'KES ' + n.toLocaleString('en-KE');
+  document.getElementById('calc-amount').textContent = fmt(fee) + ' minimum';
+  document.getElementById('calc-note').textContent =
+    'Indicative minimum per ARO Schedule 1 (lower scale). Excludes disbursements: stamp duty (' +
+    (type === 'sale' ? '4% of value' : 'varies') +
+    '), registration fees (KES 2,000–5,000), search fees, and travel. Exact fee confirmed in writing before engagement.';
+  el.classList.add('show');
+}
+
+/* ===== LIVE CHAT WIDGET ===== */
+const chatResponses = {
+  'i need legal advice': { text: 'Of course. To direct you to the right team, which area of law does your matter involve?', opts: ['Family Law','Succession','Employment','Criminal','Cyber/Defamation','Land/Property','Immigration','Corporate'] },
+  'book a consultation': { text: 'Great — you can book a consultation directly on our bookings page. Slots are available via phone, WhatsApp, Zoom or in-person. Shall I take you there?', opts: ['Yes, go to bookings','Tell me the fees first'] },
+  'fee information': { text: 'Our fees are set at or above the ARO (Advocates Remuneration Order) minimum scales. Initial consultations start at KES 2,000 (30 min). Would you like to see our full fee guide?', opts: ['Yes, show fee guide','Book a consultation'] },
+  'urgent matter': { text: 'For urgent matters, please WhatsApp us directly at +254 700 000 000. We offer same-day consultations at KES 5,000. What is the nature of your urgent matter?', opts: ['Criminal/Arrest','Injunction needed','Defamation takedown','Estate fraud','Other urgent'] },
+  'yes, go to bookings': { text: 'Taking you to the bookings page now!', action: () => showPage('booking'), opts: [] },
+  'yes, show fee guide': { text: 'Opening the fee guide now!', action: () => showPage('fees'), opts: [] },
+  'tell me the fees first': { text: 'Our fee guide covers all practice areas with ARO-based minimum scales and a property fee calculator. Opening it now.', action: () => showPage('fees'), opts: [] },
+  'default': { text: 'Thank you for reaching out. For a prompt, detailed response, please WhatsApp us at +254 700 000 000 or book a consultation — our team responds within 24 hours.', opts: ['Book a consultation','WhatsApp us'] },
+};
+
+Object.keys(chatResponses).forEach(k => {
+  ['family law','succession','employment','criminal','cyber/defamation','land/property','immigration','corporate'].forEach(area => {
+    chatResponses[area] = { text: `Our ${area} team is available. Would you like to book a consultation or use our Legal Situation Checker to understand your rights first?`, opts: ['Book a consultation','Try Legal Checker'] };
+  });
+  chatResponses['try legal checker'] = { text: 'Opening the Legal Checker now — describe your situation and it will identify the relevant Kenyan law.', action: () => showPage('checker'), opts: [] };
+  chatResponses['whatsapp us'] = { text: 'You can reach us on WhatsApp at +254 700 000 000. We respond within a few hours during business hours (Mon–Fri, 8am–6pm EAT) and are available 24/7 for emergencies.', opts: [] };
+});
+
+function toggleChat() {
+  document.getElementById('chat-box').classList.toggle('open');
+}
+
+function addChatMsg(text, who) {
+  const msgs = document.getElementById('chat-messages');
+  const div = document.createElement('div');
+  div.className = 'chat-msg ' + who;
+  div.textContent = text;
+  msgs.appendChild(div);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function setChatOptions(opts) {
+  const el = document.getElementById('chat-options');
+  el.innerHTML = opts.map(o => `<button class="chat-opt" onclick="chatOption('${o.toLowerCase()}')">${o}</button>`).join('');
+}
+
+function chatOption(key) {
+  addChatMsg(key.charAt(0).toUpperCase() + key.slice(1), 'user');
+  document.getElementById('chat-options').innerHTML = '';
+  setTimeout(() => {
+    const resp = chatResponses[key.toLowerCase()] || chatResponses['default'];
+    addChatMsg(resp.text, 'bot');
+    if (resp.opts && resp.opts.length) setChatOptions(resp.opts);
+    if (resp.action) setTimeout(resp.action, 800);
+  }, 400);
+}
+
+function sendChat() {
+  const input = document.getElementById('chat-input');
+  const text = input.value.trim();
+  if (!text) return;
+  addChatMsg(text, 'user');
+  input.value = '';
+  document.getElementById('chat-options').innerHTML = '';
+  const lower = text.toLowerCase();
+  const key = Object.keys(chatResponses).find(k => lower.includes(k)) || 'default';
+  setTimeout(() => {
+    const resp = chatResponses[key];
+    addChatMsg(resp.text, 'bot');
+    if (resp.opts && resp.opts.length) setChatOptions(resp.opts);
+    if (resp.action) setTimeout(resp.action, 800);
+  }, 500);
+}
+
+/* ===== SCHEMA MARKUP (JSON-LD for Google) ===== */
+(function injectSchema() {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Ondiek Oginga & Company, Advocates",
+    "url": "https://www.ondiekoginga.co.ke",
+    "logo": "https://www.ondiekoginga.co.ke/logo.png",
+    "description": "A virtual law firm delivering accessible, professional legal services grounded in Kenyan law. Practice areas: family law, succession, corporate, immigration, human rights, employment, conveyancing, cyber law, criminal defence, defamation.",
+    "telephone": "+254700000000",
+    "email": "info@ondiekoginga.co.ke",
+    "address": { "@type": "PostalAddress", "addressLocality": "Nairobi", "addressCountry": "KE" },
+    "areaServed": { "@type": "Country", "name": "Kenya" },
+    "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" }],
+    "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Legal Services", "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Family Law" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Succession & Estates" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corporate & Commercial Law" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Immigration Law" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Employment Law" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criminal Defence" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cyber Law" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Defamation" } }
+    ]}
+  };
+  const s = document.createElement('script');
+  s.type = 'application/ld+json';
+  s.text = JSON.stringify(schema, null, 2);
+  document.head.appendChild(s);
+})();
+
+
+</script>
+</body>
+</html>
